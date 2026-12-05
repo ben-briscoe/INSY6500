@@ -35,5 +35,5 @@ Import the `.mdszip` files into Cameo 2026x Refresh1 with SysML v2 support.
 The library chain is GlueCore → GlueModels → GlueOptics → AdaptiveOpticsStudy.
 
 Plugin build instructions are in [tools/PLUGINS.md](tools/PLUGINS.md).
-Running new simulations also requires a native Glue/Glue Optics installation
-and access to a configured cluster; neither is needed for the dashboard or notebook.
+Running new simulations would require native Glue/Glue Optics installation
+and access to our HPC cluster. Those are not either government-owned or Radiance proprietary and not included in this distribution.
