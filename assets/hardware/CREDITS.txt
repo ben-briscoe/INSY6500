@@ -1,0 +1,14 @@
+Hardware photographs
+
+bmc-multi-dm.jpg
+Product photo: Boston Micromachines Corporation, Multi-DM.
+https://bostonmicromachines.com/products/deformable-mirrors/standard-deformable-mirrors/
+Image: https://bostonmicromachines.com/wp-content/uploads/2020/04/multi-DM-330x319-1.jpg
+
+imagine-optic-haso-first.webp
+Product photo: Imagine Optic, HASO FIRST wavefront sensor.
+https://www.imagine-optic.com/products/haso4-first-wavefront-sensor/
+Image: https://www.imagine-optic.com/wp-content/uploads/2026/01/haso-first-wavefront-sensor-600x400.webp
+
+These manufacturer-owned photographs illustrate hardware examples; they do
+not depict the simulated hardware configuration. No open license is asserted.

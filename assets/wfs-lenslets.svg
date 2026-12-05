@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="wfs-title wfs-desc">
+  <title id="wfs-title">How a Shack–Hartmann wavefront sensor measures distortion</title>
+  <desc id="wfs-desc">Small lenses divide the incoming wavefront into patches. Each lenslet focuses its patch onto a separate camera region. A local tilt shifts that spot away from its calibrated reference position. The grid compares reference circles with measured bright spots.</desc>
+  <defs>
+    <marker id="view-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#9fb6ca" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <radialGradient id="spot-glow">
+      <stop stop-color="#b9f5ff"/>
+      <stop offset=".28" stop-color="#18bdf7"/>
+      <stop offset="1" stop-color="#18bdf7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="718" height="378" rx="10" fill="#071a33" stroke="#254765"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g fill="#eaf7ff" font-size="22" font-weight="600" text-anchor="middle">
+      <text x="105" y="38">Incoming</text>
+      <text x="105" y="65">wavefront</text>
+      <text x="280" y="38">Lenslet</text>
+      <text x="280" y="65">array</text>
+      <text x="452" y="38">Camera</text>
+      <text x="452" y="65">detector</text>
+      <text x="612" y="65">Spot grid</text>
+    </g>
+    <!-- Phase fronts before the lenslet array. -->
+    <g fill="none" stroke="#b0efff" stroke-width="2.4" stroke-linecap="round">
+      <path d="M69 91C84 113 60 136 76 159S85 198 70 222 61 256 78 278" opacity=".55"/>
+      <path d="M114 91C131 114 103 138 119 160S130 201 115 223 106 257 122 278" opacity=".7"/>
+      <path d="M159 91C177 115 146 138 164 163S176 201 159 226 151 259 168 278"/>
+    </g>
+    <!-- Three lenslets shown in side section; every cone ends at its own detector spot. -->
+    <g fill="#18bdf7" fill-opacity=".09" stroke="none">
+      <path d="M282 94V134L452 122Z"/>
+      <path d="M282 153V193L452 171Z"/>
+      <path d="M282 235V275L452 256Z"/>
+    </g>
+    <g fill="none" stroke="#5ecfee" stroke-width="1.7">
+      <path d="M190 89 273 94M190 129 273 134M282 94 452 122 282 134"/>
+      <path d="M190 157 273 153M190 197 273 193M282 153 452 171 282 193"/>
+      <path d="M190 231 273 235M190 271 273 275M282 235 452 256 282 275"/>
+    </g>
+    <g fill="#18bdf7" fill-opacity=".2" stroke="#b0efff" stroke-width="2">
+      <path d="M280 84Q295 112 280 140Q265 112 280 84Z"/>
+      <path d="M280 152Q295 180 280 208Q265 180 280 152Z"/>
+      <path d="M280 220Q295 248 280 276Q265 248 280 220Z"/>
+    </g>
+    <path d="M453 86V284" stroke="#426783" stroke-width="8" stroke-linecap="round"/>
+    <path d="M453 86V284" stroke="#9fb6ca" stroke-width="1"/>
+    <g fill="#071a33" stroke="#9fb6ca" stroke-width="1.6">
+      <circle cx="452" cy="112" r="5"/>
+      <circle cx="452" cy="180" r="5"/>
+      <circle cx="452" cy="248" r="5"/>
+    </g>
+    <g fill="#b9f5ff">
+      <circle cx="452" cy="122" r="4"/>
+      <circle cx="452" cy="171" r="4"/>
+      <circle cx="452" cy="256" r="4"/>
+    </g>
+    <path d="M472 183H516" fill="none" stroke="#9fb6ca" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#view-arrow)"/>
+    <!-- Front view of the camera's separate subaperture cells. -->
+    <rect x="528" y="102" width="168" height="168" rx="5" fill="#0d2746" stroke="#426783" stroke-width="1.5"/>
+    <path d="M584 102V270M640 102V270M528 158H696M528 214H696" stroke="#254765" stroke-width="1.5"/>
+    <g fill="none" stroke="#9fb6ca" stroke-width="1.3">
+      <circle cx="556" cy="130" r="5"/><circle cx="612" cy="130" r="5"/><circle cx="668" cy="130" r="5"/>
+      <circle cx="556" cy="186" r="5"/><circle cx="612" cy="186" r="5"/><circle cx="668" cy="186" r="5"/>
+      <circle cx="556" cy="242" r="5"/><circle cx="612" cy="242" r="5"/><circle cx="668" cy="242" r="5"/>
+    </g>
+    <g fill="url(#spot-glow)">
+      <circle cx="563" cy="137" r="11"/><circle cx="603" cy="124" r="11"/><circle cx="673" cy="138" r="11"/>
+      <circle cx="549" cy="179" r="11"/><circle cx="618" cy="181" r="11"/><circle cx="677" cy="191" r="11"/>
+      <circle cx="560" cy="249" r="11"/><circle cx="605" cy="236" r="11"/><circle cx="675" cy="247" r="11"/>
+    </g>
+    <g fill="#9fb6ca" font-size="20">
+      <circle cx="38" cy="316" r="5" fill="none" stroke="#9fb6ca" stroke-width="1.5"/>
+      <text x="52" y="323">Reference spot</text>
+      <circle cx="251" cy="316" r="5" fill="#18bdf7"/>
+      <text x="265" y="323">Measured spot</text>
+    </g>
+    <text x="30" y="358" fill="#eaf7ff" font-size="22">Spot shifts reveal the local wavefront slope.</text>
+  </g>
+</svg>

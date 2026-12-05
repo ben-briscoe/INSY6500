@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="org.radiance.aostudy" name="Glue Study Campaigns" version="1.0.0"
+        provider-name="Radiance research tools" class="org.radiance.aostudy.AOStudyPlugin">
+    <requires><api version="1.0"/></requires>
+    <runtime><library name="ao-study-plugin.jar"/></runtime>
+</plugin>

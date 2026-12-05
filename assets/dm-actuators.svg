@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="dm-title dm-desc">
+  <title id="dm-title">How actuators shape a deformable mirror</title>
+  <desc id="dm-desc">Side view of a continuous reflective mirror surface supported by seven actuators on a rigid base. Different actuator extensions create a smooth curved surface. A double-headed arrow indicates up and down movement.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#0d2746"/>
+      <stop offset="1" stop-color="#071a33"/>
+    </linearGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b0efff"/>
+      <stop offset="1" stop-color="#426783"/>
+    </linearGradient>
+    <marker id="motion-arrow" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L8 4 0 8Z" fill="#18bdf7"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="378" rx="10" fill="url(#panel)" stroke="#254765"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="26" y="39" fill="#eaf7ff" font-size="25" font-weight="600">A mirror shaped by its actuators</text>
+    <text x="39" y="92" fill="#eaf7ff" font-size="23">Reflective surface</text>
+    <path d="M230 98L270 151" fill="none" stroke="#7799b6" stroke-width="1.5"/>
+    <circle cx="270" cy="151" r="3" fill="#b0efff"/>
+    <!-- Each actuator connects the rigid base to the underside of the continuous facesheet. -->
+    <g fill="#18bdf7" stroke="#7dd3fc" stroke-width="1.2">
+      <rect x="126" y="180" width="8" height="67" rx="2"/>
+      <rect x="201" y="155" width="8" height="92" rx="2"/>
+      <rect x="276" y="165" width="8" height="82" rx="2"/>
+      <rect x="351" y="195" width="8" height="52" rx="2"/>
+      <rect x="426" y="188" width="8" height="59" rx="2"/>
+      <rect x="501" y="156" width="8" height="91" rx="2"/>
+      <rect x="576" y="174" width="8" height="73" rx="2"/>
+    </g>
+    <g fill="#123b5b" stroke="#426783" stroke-width="1.5">
+      <rect x="113" y="247" width="34" height="41" rx="4"/>
+      <rect x="188" y="247" width="34" height="41" rx="4"/>
+      <rect x="263" y="247" width="34" height="41" rx="4"/>
+      <rect x="338" y="247" width="34" height="41" rx="4"/>
+      <rect x="413" y="247" width="34" height="41" rx="4"/>
+      <rect x="488" y="247" width="34" height="41" rx="4"/>
+      <rect x="563" y="247" width="34" height="41" rx="4"/>
+    </g>
+    <g stroke="#18bdf7" stroke-width="2" opacity=".65">
+      <path d="M121 270H139M196 270H214M271 270H289M346 270H364M421 270H439M496 270H514M571 270H589"/>
+    </g>
+    <rect x="100" y="288" width="515" height="26" rx="4" fill="#254765" stroke="#7799b6" stroke-width="1.5"/>
+    <path d="M100 178C115 178 115 170 130 170C155 170 180 145 205 145C230 145 255 155 280 155C305 155 330 185 355 185C380 185 405 178 430 178C455 178 480 146 505 146C530 146 555 164 580 164C595 164 600 174 615 174L615 184C600 184 595 174 580 174C555 174 530 156 505 156C480 156 455 188 430 188C405 188 380 195 355 195C330 195 305 165 280 165C255 165 230 155 205 155C180 155 155 180 130 180C115 180 115 188 100 188Z" fill="url(#mirror)"/>
+    <path d="M100 178C115 178 115 170 130 170C155 170 180 145 205 145C230 145 255 155 280 155C305 155 330 185 355 185C380 185 405 178 430 178C455 178 480 146 505 146C530 146 555 164 580 164C595 164 600 174 615 174" fill="none" stroke="#eaf7ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M662 171V228" fill="none" stroke="#18bdf7" stroke-width="2.2" marker-start="url(#motion-arrow)" marker-end="url(#motion-arrow)"/>
+    <g fill="#9fb6ca" font-size="22">
+      <text x="620" y="266">Up/down</text>
+      <text x="628" y="293">motion</text>
+    </g>
+    <g fill="#eaf7ff" font-size="23">
+      <text x="52" y="352">Actuators</text>
+      <text x="538" y="352">Base</text>
+    </g>
+    <g fill="none" stroke="#7799b6" stroke-width="1.5">
+      <path d="M169 342L203 277"/>
+      <path d="M565 329V314"/>
+    </g>
+    <g fill="#7799b6">
+      <circle cx="203" cy="277" r="3"/>
+      <circle cx="565" cy="314" r="3"/>
+    </g>
+  </g>
+</svg>

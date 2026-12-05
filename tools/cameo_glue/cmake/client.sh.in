@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+client_data=$(CDPATH= cd -- "$(dirname -- "$0")/@_clientDataFromBin@" && pwd)
+export PYTHONPATH="$client_data/cameo_glue/python:$client_data/cameo_glue_bridge${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONDONTWRITEBYTECODE=1
+exec "@Python3_EXECUTABLE@" @_moduleArguments@ "$@"

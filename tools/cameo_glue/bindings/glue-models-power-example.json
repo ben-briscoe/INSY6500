@@ -1,0 +1,144 @@
+{
+  "schema": "glue-cameo-library-v1",
+  "library_id": "org.radiance.glue.power-verification",
+  "version": "2026.11.1",
+  "core_contract_version": "2026.11.1",
+  "sysml_root": "GluePowerVerification",
+  "dependencies": [
+    {
+      "library_id": "org.radiance.glue.core",
+      "version": "2026.11.1"
+    }
+  ],
+  "description": "Small existing Glue Models Power fixture. Requires the Power native library; not an optical study layout.",
+  "definitions": [
+    {
+      "sysml_type": "GluePowerVerification::BatteryApi",
+      "native_type": "glue::models::api::power::Battery",
+      "role": "api",
+      "library": "Power",
+      "constructible": false,
+      "inputs": {},
+      "references": {},
+      "semantic_bases": []
+    },
+    {
+      "sysml_type": "GluePowerVerification::LoadApi",
+      "native_type": "glue::models::api::power::Load",
+      "role": "api",
+      "library": "Power",
+      "constructible": false,
+      "inputs": {},
+      "references": {},
+      "semantic_bases": []
+    },
+    {
+      "sysml_type": "GluePowerVerification::Load",
+      "native_type": "glue::models::power::Load",
+      "role": "model",
+      "library": "Power",
+      "inputs": {},
+      "references": {},
+      "excluded_inputs": {
+        "power": "Constant-power control is deliberately outside this constant-current proof fixture."
+      },
+      "excluded_references": {
+        "switch": "Optional physical switch is outside this bounded fixture."
+      },
+      "semantic_bases": [
+        "GluePowerVerification::LoadApi",
+        "GlueCore::OrderObject"
+      ]
+    },
+    {
+      "sysml_type": "GluePowerVerification::Battery",
+      "native_type": "glue::models::power::Battery",
+      "role": "model",
+      "library": "Power",
+      "inputs": {
+        "capacity": {
+          "path": "capacity",
+          "units": "J",
+          "contract": {
+            "required": false,
+            "value_kind": "number"
+          }
+        },
+        "soc": {
+          "path": "soc",
+          "contract": {
+            "required": false,
+            "value_kind": "number"
+          }
+        },
+        "voltage": {
+          "path": "voltage",
+          "units": "V",
+          "contract": {
+            "required": false,
+            "value_kind": "number"
+          }
+        },
+        "minSoC": {
+          "path": "minSoC",
+          "contract": {
+            "required": false,
+            "value_kind": "number"
+          }
+        }
+      },
+      "references": {
+        "loads": {
+          "name": "loads",
+          "many": true,
+          "contract": {
+            "required": true,
+            "target_type": "glue::models::api::power::Load"
+          }
+        }
+      },
+      "excluded_references": {
+        "safetySwitch": "Optional battery safety-switch hardware is outside this bounded fixture."
+      },
+      "semantic_bases": [
+        "GlueCore::OrderObject",
+        "GluePowerVerification::BatteryApi"
+      ]
+    },
+    {
+      "sysml_type": "GluePowerVerification::ConstantCurrentLoad",
+      "native_type": "glue::models::power::ConstantCurrentLoad",
+      "role": "model",
+      "library": "Power",
+      "inputs": {
+        "current": {
+          "path": "current",
+          "units": "A",
+          "contract": {
+            "required": false,
+            "value_kind": "number"
+          }
+        }
+      },
+      "references": {
+        "battery": {
+          "name": "battery",
+          "many": false,
+          "contract": {
+            "required": true,
+            "target_type": "glue::models::api::power::Battery"
+          }
+        }
+      },
+      "absent_inputs": [
+        "power"
+      ],
+      "excluded_inputs": {
+        "power": "ConstantCurrentLoad::RegisterIO explicitly unregisters the inherited constant-power input; only current is configurable."
+      },
+      "semantic_bases": [
+        "GluePowerVerification::Load"
+      ]
+    }
+  ]
+}

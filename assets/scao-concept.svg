@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="575" viewBox="0 0 1100 575" role="img" aria-labelledby="scao-title scao-desc">
+  <title id="scao-title">Single-conjugate adaptive optics feedback loop</title>
+  <desc id="scao-desc">A BIL and primary laser share one deformable mirror. The beacon illuminates the distant receiver. Reflected beacon light returns through the atmosphere and optical train to a wavefront sensor. Reconstruction and control convert those measurements into mirror commands. The shaped primary beam propagates to the receiver.</desc>
+  <defs>
+    <marker id="primary-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#ffae75"/></marker>
+    <marker id="beacon-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#b89cff"/></marker>
+    <marker id="return-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#18bdf7"/></marker>
+    <marker id="control-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9Z" fill="#78d8b5"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1098" height="573" rx="12" fill="#071a33" stroke="#254765"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="30" y="40" fill="#eaf7ff" font-size="25" font-weight="600">Single-conjugate AO: one corrective mirror</text>
+    <!-- Electronics sit above the optical train. -->
+    <rect x="195" y="92" width="190" height="76" rx="8" fill="#0d2746" stroke="#18bdf7"/>
+    <rect x="455" y="92" width="250" height="76" rx="8" fill="#12362f" stroke="#78d8b5"/>
+    <g text-anchor="middle" fill="#eaf7ff" font-size="21" font-weight="600">
+      <text x="290" y="122">Wavefront sensor</text>
+      <text x="290" y="149">(WFS)</text>
+      <text x="580" y="122">Reconstruction</text>
+      <text x="580" y="149">+ control</text>
+    </g>
+    <path d="M385 130H455" fill="none" stroke="#78d8b5" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#control-arrow)"/>
+    <path d="M580 168V207H474V268H460" fill="none" stroke="#78d8b5" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#control-arrow)"/>
+    <text x="484" y="229" fill="#78d8b5" font-size="18">Mirror commands</text>
+    <!-- One turbulence indicator introduces the SCAO concept. -->
+    <rect x="659" y="249" width="188" height="173" rx="38" fill="#18bdf7" opacity=".08"/>
+    <g fill="none" stroke="#6dcfc1" stroke-width="1.5" opacity=".3">
+      <path d="M674 269Q708 246 741 268T832 269M674 405Q708 382 741 404T832 405"/>
+      <path d="M678 252Q709 232 742 251T828 251M678 421Q710 400 743 420T828 420"/>
+    </g>
+    <text x="753" y="230" fill="#9fb6ca" font-size="20" text-anchor="middle">Turbulence</text>
+    <!-- The same DM acts on the distinct optical channels. -->
+    <rect x="350" y="250" width="110" height="172" rx="8" fill="#123b5b" stroke="#426783" stroke-width="1.5"/>
+    <text x="405" y="236" fill="#eaf7ff" font-size="22" font-weight="600" text-anchor="middle">DM</text>
+    <path d="M399 266Q414 300 399 334T400 406" fill="none" stroke="#b0efff" stroke-width="3" opacity=".55"/>
+    <rect x="958" y="250" width="110" height="172" rx="8" fill="#0d2746" stroke="#426783" stroke-width="1.5"/>
+    <text x="1013" y="236" fill="#eaf7ff" font-size="21" font-weight="600" text-anchor="middle">Receiver</text>
+    <!-- Beacon transmission and reflection. -->
+    <path d="M180 288H958" fill="none" stroke="#b89cff" stroke-width="3" marker-end="url(#beacon-arrow)"/>
+    <path d="M958 288H1025V328H958" fill="none" stroke="#18bdf7" stroke-width="2.5"/>
+    <path d="M958 328H250V168" fill="none" stroke="#18bdf7" stroke-width="3" marker-end="url(#return-arrow)"/>
+    <path d="M760 288H801" fill="none" stroke="#b89cff" stroke-width="3" marker-end="url(#beacon-arrow)"/>
+    <path d="M716 328H675" fill="none" stroke="#18bdf7" stroke-width="3" marker-end="url(#return-arrow)"/>
+    <path d="M233 311 267 344" stroke="#b4c7d8" stroke-width="4"/>
+    <text x="250" y="451" fill="#9fb6ca" font-size="17" text-anchor="middle">Return pickoff</text>
+    <path d="M250 434V351" stroke="#426783" stroke-width="1"/>
+    <!-- Primary transmission. -->
+    <path d="M180 380H1025" fill="none" stroke="#ffae75" stroke-width="3.5" marker-end="url(#primary-arrow)"/>
+    <circle cx="1025" cy="380" r="15" fill="#ffae75" opacity=".16"/>
+    <circle cx="1025" cy="380" r="6" fill="#ffdcac"/>
+    <rect x="30" y="248" width="150" height="76" rx="8" fill="#231f44" stroke="#806aaf"/>
+    <rect x="30" y="345" width="150" height="70" rx="8" fill="#3a2b2a" stroke="#a87554"/>
+    <g fill="#eaf7ff" font-size="20" font-weight="600" text-anchor="middle">
+      <text x="105" y="294">BIL</text>
+      <text x="105" y="374">Primary</text>
+      <text x="105" y="398">laser</text>
+    </g>
+    <!-- Separate beam and command legends prevent optical/data confusion. -->
+    <path d="M31 493H73" stroke="#ffae75" stroke-width="3" marker-end="url(#primary-arrow)"/>
+    <text x="87" y="500" fill="#eaf7ff" font-size="18">Primary beam</text>
+    <path d="M281 493H323" stroke="#b89cff" stroke-width="3" marker-end="url(#beacon-arrow)"/>
+    <text x="337" y="500" fill="#eaf7ff" font-size="18">BIL out</text>
+    <path d="M514 493H556" stroke="#18bdf7" stroke-width="3" marker-end="url(#return-arrow)"/>
+    <text x="570" y="500" fill="#eaf7ff" font-size="18">Beacon return</text>
+    <path d="M787 493H829" stroke="#78d8b5" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#control-arrow)"/>
+    <text x="843" y="500" fill="#eaf7ff" font-size="18">Electronic feedback</text>
+  </g>
+</svg>

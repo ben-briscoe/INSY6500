@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:radiance:glue:cameo:authored-types:v1",
+  "title": "Authored Glue Cameo type mapping",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "source_model", "binding"],
+  "properties": {
+    "schema": {"const": "glue-cameo-authored-types-v1"},
+    "source_model": {
+      "type": "object", "additionalProperties": false,
+      "required": ["uri", "sha256"],
+      "properties": {
+        "uri": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "binding": {"$ref": "urn:radiance:glue:cameo:library:v1"},
+    "unresolved_types": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["sysml_type", "reason"],
+        "properties": {"sysml_type": {"type": "string"}, "reason": {"type": "string"}}
+      }
+    }
+  }
+}

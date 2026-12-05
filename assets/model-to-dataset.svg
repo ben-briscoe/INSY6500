@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="workflow-title workflow-desc">
+  <title id="workflow-title">From the Cameo model to a simulation dataset</title>
+  <desc id="workflow-desc">Four connected stages: a Cameo model describes SysML v2 components and layouts; Hi-Fi Sim configuration files define simulation inputs and references; Slurm schedules CPU and GPU workers on the HPC cluster; matched runs produce a dataset of metrics and provenance.</desc>
+  <defs>
+    <linearGradient id="workflow-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2746"/>
+      <stop offset="1" stop-color="#0a2039"/>
+    </linearGradient>
+    <marker id="workflow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#18bdf7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="318" rx="12" fill="#071a33" stroke="#254765"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="26" y="35" fill="#9fb6ca" font-size="14" letter-spacing="1.6">MODEL-DRIVEN SIMULATION</text>
+    <g fill="url(#workflow-panel)" stroke="#254765">
+      <rect x="26" y="63" width="210" height="229" rx="8"/>
+      <rect x="272" y="63" width="210" height="229" rx="8"/>
+      <rect x="518" y="63" width="210" height="229" rx="8"/>
+      <rect x="764" y="63" width="210" height="229" rx="8"/>
+    </g>
+    <g fill="none" stroke="#18bdf7" stroke-width="2" marker-end="url(#workflow-arrow)">
+      <path d="M243 177H263"/>
+      <path d="M489 177H509"/>
+      <path d="M735 177H755"/>
+    </g>
+    <g fill="none" stroke="#18bdf7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- A connected component model. -->
+      <rect x="105" y="92" width="25" height="20" rx="3"/>
+      <rect x="143" y="119" width="25" height="20" rx="3"/>
+      <rect x="95" y="135" width="25" height="20" rx="3"/>
+      <path d="M130 102H155V119M117 112V125H107V135M120 145H155V139"/>
+      <!-- An XML configuration document. -->
+      <path d="M358 92H385L399 106V153H358ZM385 92V106H399"/>
+      <path d="m371 119-8 8 8 8m15-16 8 8-8 8m-6-20-4 24"/>
+      <!-- Networked CPU / GPU workers. -->
+      <rect x="591" y="96" width="64" height="21" rx="3"/>
+      <rect x="591" y="123" width="64" height="21" rx="3"/>
+      <path d="M602 106H621M602 133H621M623 144V155M609 155H637"/>
+      <circle cx="642" cy="106" r="2" fill="#18bdf7" stroke="none"/>
+      <circle cx="642" cy="133" r="2" fill="#18bdf7" stroke="none"/>
+      <!-- Tabular observations and the trends within them. -->
+      <rect x="839" y="94" width="60" height="59" rx="3"/>
+      <path d="M839 109H899M853 94V153M839 123H899M839 138H899" opacity=".55"/>
+      <path d="m860 139 10-9 10 2 12-16" stroke="#eaf7ff"/>
+      <circle cx="860" cy="139" r="2.3" fill="#eaf7ff" stroke="none"/>
+      <circle cx="870" cy="130" r="2.3" fill="#eaf7ff" stroke="none"/>
+      <circle cx="880" cy="132" r="2.3" fill="#eaf7ff" stroke="none"/>
+      <circle cx="892" cy="116" r="2.3" fill="#eaf7ff" stroke="none"/>
+    </g>
+    <g text-anchor="middle">
+      <g fill="#eaf7ff" font-size="20" font-weight="600">
+        <text x="131" y="193">Cameo model</text>
+        <text x="377" y="193">Hi-Fi Sim Configs</text>
+        <text x="623" y="193">HPC execution</text>
+        <text x="869" y="193">Produced Dataset</text>
+      </g>
+      <g fill="#9fb6ca" font-size="16">
+        <text x="131" y="229">SysML v2</text>
+        <text x="131" y="254">Components + layouts</text>
+        <text x="377" y="229">Native XML</text>
+        <text x="377" y="254">Inputs + references</text>
+        <text x="623" y="229">Slurm scheduler</text>
+        <text x="623" y="254">CPU + GPU workers</text>
+        <text x="869" y="229">Matched runs</text>
+        <text x="869" y="254">Metrics + provenance</text>
+      </g>
+    </g>
+  </g>
+</svg>

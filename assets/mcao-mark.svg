@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="mcao-title mcao-description">
+  <title id="mcao-title">MCAO wavefront correction</title>
+  <desc id="mcao-description">Distorted wavefront traces pass through two optical planes and emerge as an aligned beam.</desc>
+  <path d="M27 11V53" stroke="#18bdf7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M43 15V49" stroke="#38d483" stroke-width="2.5" stroke-linecap="round"/>
+  <g stroke="#eaf7ff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 18C9 9 14 27 19 20S24 17 27 21C32 26 37 20 43 24L59 27"/>
+    <path d="M5 32C10 23 14 41 19 33S24 29 27 32C33 36 37 29 43 32H59"/>
+    <path d="M5 46C9 37 14 55 19 46S24 43 27 43C32 38 37 44 43 40L59 37"/>
+  </g>
+</svg>

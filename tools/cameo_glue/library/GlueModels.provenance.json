@@ -1,0 +1,192 @@
+{
+  "schema": "glue-cameo-source-aligned-catalog-v1",
+  "authoring_working_copy": true,
+  "live_cameo_reorganization_verified": false,
+  "saved_native_source_verified": false,
+  "native_instance_export_verified": false,
+  "source_candidate": {
+    "path": "GlueModels.sysml",
+    "sha256": "b58c710613b671a54bf068c78c80e6cde349bb72f83a7a7d6e6d7de750e1940e"
+  },
+  "core_version": "2026.11.1",
+  "models_version": "2026.11.0",
+  "selected_dependency": {
+    "package": "glue-models",
+    "version": "2026.11.0",
+    "selection": "Configured public include roots and native library directory"
+  },
+  "definitions": 21,
+  "components": [
+    {
+      "native_type": "glue::models::api::sensor::Camera",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/sensor/Camera.hpp",
+      "sysml_type": "gluemodels::Api::sensor::ModelsCameraApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::api::Platform",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/platform/Platform.hpp",
+      "sysml_type": "gluemodels::Api::platform::ModelsPlatformApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::sensor::SimpleIrFrameEffect",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/camera/effects/SimpleIrEffect.hpp",
+      "sysml_type": "gluemodels::Sensor::camera::effects::ModelsSimpleIrFrameEffectApi",
+      "native_library": "Sensor"
+    },
+    {
+      "native_type": "glue::models::api::sensor::TrackSensor",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/sensor/TrackSensor.hpp",
+      "sysml_type": "gluemodels::Api::sensor::ModelsTrackSensorApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::api::environment::SceneInfo",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/environment/SceneInfo.hpp",
+      "sysml_type": "gluemodels::Api::environment::ModelsSceneInfoApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::api::environment::RelGeo",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/environment/RelGeo.hpp",
+      "sysml_type": "gluemodels::Api::environment::ModelsRelGeoApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::api::environment::IrPropagation",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/environment/IrPropagation.hpp",
+      "sysml_type": "gluemodels::Api::environment::ModelsIrPropagationApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::api::Vulnerability",
+      "owning_cmake_target": "Api",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/api/vulnerability/Vulnerability.hpp",
+      "sysml_type": "gluemodels::Api::vulnerability::ModelsVulnerabilityApi",
+      "native_library": "Api"
+    },
+    {
+      "native_type": "glue::models::sensor::SimpleIrObjectEffect",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/camera/effects/SimpleIrEffect.hpp",
+      "sysml_type": "gluemodels::Sensor::camera::effects::ModelsSimpleIrObjectEffectApi",
+      "native_library": "Sensor"
+    },
+    {
+      "native_type": "glue::models::sensor::SimpleIrCameraEffect",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/camera/effects/SimpleIrEffect.hpp",
+      "sysml_type": "gluemodels::Sensor::camera::effects::ModelsSimpleIrCameraEffectApi",
+      "native_library": "Sensor"
+    },
+    {
+      "native_type": "glue::models::platform::Base",
+      "owning_cmake_target": "Platform",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/platform/Base.hpp",
+      "sysml_type": "gluemodels::Platform::Base",
+      "native_library": "Platform"
+    },
+    {
+      "native_type": "glue::models::platform::Stationary",
+      "owning_cmake_target": "Platform",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/platform/Stationary.hpp",
+      "sysml_type": "gluemodels::Platform::Stationary",
+      "native_library": "Platform"
+    },
+    {
+      "native_type": "glue::models::platform::ConstantMotion",
+      "owning_cmake_target": "Platform",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/platform/ConstantMotion.hpp",
+      "sysml_type": "gluemodels::Platform::ConstantMotion",
+      "native_library": "Platform"
+    },
+    {
+      "native_type": "glue::models::platform::Relative",
+      "owning_cmake_target": "Platform",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/platform/Relative.hpp",
+      "sysml_type": "gluemodels::Platform::Relative",
+      "native_library": "Platform"
+    },
+    {
+      "native_type": "glue::models::platform::RelGeo",
+      "owning_cmake_target": "Platform",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/platform/RelGeo.hpp",
+      "sysml_type": "gluemodels::Platform::RelGeo",
+      "native_library": "Platform"
+    },
+    {
+      "native_type": "glue::models::common::FOVBounds",
+      "owning_cmake_target": "Common",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/common/FOVBounds.hpp",
+      "sysml_type": "gluemodels::Common::FOVBounds",
+      "native_library": "Platform"
+    },
+    {
+      "native_type": "glue::models::environment::SceneInfo",
+      "owning_cmake_target": "Environment",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/environment/SceneInfo.hpp",
+      "sysml_type": "gluemodels::Environment::SceneInfo",
+      "native_library": "Environment"
+    },
+    {
+      "native_type": "glue::models::sensor::SimpleIr",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/camera/SimpleIr.hpp",
+      "sysml_type": "gluemodels::Sensor::camera::SimpleIr",
+      "native_library": "Sensor"
+    },
+    {
+      "native_type": "glue::models::sensor::GeometricSensor",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/GeometricSensor.hpp",
+      "sysml_type": "gluemodels::Sensor::GeometricSensor",
+      "native_library": "Sensor"
+    },
+    {
+      "native_type": "glue::models::sensor::MLRRNoiseAER",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/MLRRNoiseAER.hpp",
+      "sysml_type": "gluemodels::Sensor::MLRRNoiseAER",
+      "native_library": "Sensor"
+    },
+    {
+      "native_type": "glue::models::sensor::Background",
+      "owning_cmake_target": "Sensor",
+      "source_repository": "models",
+      "source_header": "../models/src/glue/models/sensor/camera/effects/Background.hpp",
+      "sysml_type": "gluemodels::Sensor::camera::effects::Background",
+      "native_library": "Sensor"
+    }
+  ],
+  "ownership_map": "source-ownership.json",
+  "scope": "Declared platform and sensor provider closure, not the entire Models repository.",
+  "native_provider_scope": "Observed Core catalog after loading Platform, Sensor, Environment. Core attributes linked Common registrations to the first selected library; source owning targets remain separate."
+}

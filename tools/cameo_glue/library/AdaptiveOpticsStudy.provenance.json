@@ -1,0 +1,1319 @@
+{
+  "schema": "glue-cameo-source-aligned-catalog-v1",
+  "authoring_working_copy": true,
+  "live_cameo_reorganization_verified": false,
+  "saved_native_source_verified": false,
+  "native_instance_export_verified": false,
+  "source_candidate": {
+    "path": "AdaptiveOpticsStudy.sysml",
+    "sha256": "62ae583e53d1b277a1cc0d3c0e47a77d7202917b83e978f0158772148e866276"
+  },
+  "core_version": "2026.11.1",
+  "definitions": 25,
+  "components": [
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'API Contracts'::ScalarFieldLink",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'API Contracts'::BeamBundleLink",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'API Contracts'::CommandBundleLink",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::ArtifactResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::GlueXmlTemplate",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::LayoutManifest",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::WfsCalibrationResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::DetectorCalibrationResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::ReconstructorCalibrationResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::ControlCalibrationResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::NominalFieldResource",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::StudyDefinitionFile",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::TurbulenceRegion",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::OpticalBench",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::CorrectionOptics",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::TurbulenceEnvironment",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::BeaconOptics",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::WavefrontSensingAndControl",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::EvaluationAssembly",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::OpticalTrainAssembly",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::WfsStationAssembly",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::SimulationSupport",
+      "native_library": ""
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "",
+      "source_repository": "optics",
+      "source_header": "",
+      "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::SimulationAssetCollection",
+      "native_library": ""
+    }
+  ],
+  "ownership_map": "source-ownership.json",
+  "execution_fixtures": {
+    "schema": "glue-cameo-execution-authoring-v1",
+    "candidate_only": true,
+    "live_cameo_verified": false,
+    "native_export_verified": false,
+    "physics_parity_verified": false,
+    "native_serialization_profile": "existing-unchanged-native-XML-writer",
+    "binary_value_preservation_claimed": false,
+    "cases": [
+      {
+        "case": "mcao",
+        "entrypoint": "AdaptiveOpticsStudy::Configurations::MCAO::AdaptiveOpticsStudy",
+        "design_layout": "AdaptiveOpticsStudy::'Optics Layouts'::'MCAO Testbed'",
+        "source_template": {
+          "path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/template.xml",
+          "sha256": "0c2c190c609484e9409cbfaeedbfb780d2060565f65a9979c0d77d96375833e8",
+          "bytes": 142097
+        },
+        "snapshot_path": "/home/bbriscoe/workspace/optics/output/ao-execution-preparation-20261111/mcao-native-xml-snapshot.json",
+        "snapshot_sha256": "7c1cf1e933ac1998d0f93e3d0405e9b2d4a67a311596c69c0b21f7cf870e7a4a",
+        "native_counts": {
+          "systems": 1,
+          "objects": 216,
+          "references": 349,
+          "resources": 5
+        },
+        "configured_attributes": 1961,
+        "references": 293,
+        "simulation_root": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao",
+        "layout_manifest_sha256": "ba557d7445195002afc541285bf2d5bcd71b35e8885c70040580a25097e00eee",
+        "assets": [
+          {
+            "bindings": [
+              {
+                "pointer": "/values/independentFixedPatternSeed",
+                "target": "NFDetector.independentFixedPatternSeed"
+              },
+              {
+                "pointer": "/values/fixedPatternSeed",
+                "target": "NFDetector.fixedPatternSeed"
+              },
+              {
+                "pointer": "/values/qe",
+                "target": "NFDetector.qe"
+              },
+              {
+                "pointer": "/values/fullWell_e",
+                "target": "NFDetector.fullWell_e"
+              },
+              {
+                "pointer": "/values/readNoise_e",
+                "target": "NFDetector.readNoise_e"
+              },
+              {
+                "pointer": "/values/darkCurrent_e_s",
+                "target": "NFDetector.darkCurrent_e_s"
+              },
+              {
+                "pointer": "/values/nativeAdcBits",
+                "target": "NFDetector.nativeAdcBits"
+              },
+              {
+                "pointer": "/values/adcBiasAdu",
+                "target": "NFDetector.adcBiasAdu"
+              },
+              {
+                "pointer": "/values/prnuSigma",
+                "target": "NFDetector.prnuSigma"
+              },
+              {
+                "pointer": "/values/dsnuSigma_e",
+                "target": "NFDetector.dsnuSigma_e"
+              },
+              {
+                "pointer": "/values/columnFpnSigma",
+                "target": "NFDetector.columnFpnSigma"
+              },
+              {
+                "pointer": "/values/diffusionSigmaPx",
+                "target": "NFDetector.diffusionSigmaPx"
+              }
+            ],
+            "id": "nf-detector",
+            "path": "calibrations/nf-detector.json",
+            "sha256": "6459760dc6026292e25f63953418fc181410359a9cd8eb36bb17d5ec5d2a6f48",
+            "version": "sha256:28be7d48f4eb76515ca645de113964b8980702c6324af3bc34515edfea1313e3",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/nf-detector.json",
+            "bytes": 471
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/referencePlane",
+                "target": "NFWfs.referencePlane"
+              },
+              {
+                "pointer": "/values/calibration",
+                "target": "NFWfs.calibration"
+              },
+              {
+                "pointer": "/values/electronsPerAdu",
+                "target": "NFWfs.electronsPerAdu"
+              },
+              {
+                "pointer": "/values/biasAdu",
+                "target": "NFWfs.biasAdu"
+              },
+              {
+                "pointer": "/values/readNoiseElectrons",
+                "target": "NFWfs.readNoiseElectrons"
+              },
+              {
+                "pointer": "/values/minimumFluxAdu",
+                "target": "NFWfs.minimumFluxAdu"
+              },
+              {
+                "pointer": "/values/enabledSubapertures",
+                "target": "NFWfs.enabledSubapertures"
+              },
+              {
+                "pointer": "/values/referenceX_m",
+                "target": "NFWfs.referenceX_m"
+              },
+              {
+                "pointer": "/values/referenceY_m",
+                "target": "NFWfs.referenceY_m"
+              }
+            ],
+            "id": "nf-wfs",
+            "path": "calibrations/nf-wfs.json",
+            "sha256": "e141f90f7a093d5f3bcae2e00c7964df49cc860bfa91b65c8b2cb1f117e0d0da",
+            "version": "sha256:382d0623f3c7dbc19a736448c14b668c43f5e67e2f19e4c13b810726c5e51fd0",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/nf-wfs.json",
+            "bytes": 1528
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/referencePlane",
+                "target": "NFEstimate.referencePlane"
+              },
+              {
+                "pointer": "/values/calibration",
+                "target": "NFEstimate.calibration"
+              },
+              {
+                "pointer": "/values/regularization",
+                "target": "NFEstimate.regularization"
+              },
+              {
+                "pointer": "/values/processingLatency_s",
+                "target": "NFEstimate.processingLatency_s"
+              },
+              {
+                "pointer": "/values/reconstructionIdentity",
+                "target": "NFEstimate.reconstructionIdentity"
+              },
+              {
+                "pointer": "/values/response",
+                "target": "NFEstimate.response"
+              }
+            ],
+            "id": "nf-reconstructor",
+            "path": "calibrations/nf-reconstructor.json",
+            "sha256": "3cff0370e0069b656b97832386892d06e54c7ee81891ac801697c4d480b8bc8e",
+            "version": "sha256:3b91da57f650827d0bbcef590e9069b0c6f1e6e7c8671e624bfdb736a83ad537",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/nf-reconstructor.json",
+            "bytes": 11977
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/planes",
+                "target": "NFMapper.planes"
+              },
+              {
+                "pointer": "/values/basisIdentities",
+                "target": "NFMapper.basisIdentities"
+              },
+              {
+                "pointer": "/values/calibrations",
+                "target": "NFMapper.calibrations"
+              },
+              {
+                "pointer": "/values/mirrors",
+                "target": "NFMapper.mirrors"
+              },
+              {
+                "pointer": "/values/sizes",
+                "target": "NFMapper.sizes"
+              },
+              {
+                "pointer": "/values/mirrorBasisIdentities",
+                "target": "NFMapper.mirrorBasisIdentities"
+              },
+              {
+                "pointer": "/values/regularization",
+                "target": "NFMapper.regularization"
+              },
+              {
+                "pointer": "/values/maxAge_s",
+                "target": "NFMapper.maxAge_s"
+              },
+              {
+                "pointer": "/values/reconstructionIdentities",
+                "target": "NFMapper.reconstructionIdentities"
+              },
+              {
+                "pointer": "/values/reference_m",
+                "target": "NFMapper.reference_m"
+              },
+              {
+                "pointer": "/values/response",
+                "target": "NFMapper.response"
+              },
+              {
+                "pointer": "/values/variances_m2",
+                "target": "NFMapper.variances_m2"
+              }
+            ],
+            "id": "nf-dm-response",
+            "path": "calibrations/nf-dm-response.json",
+            "sha256": "f42dc1c8b6a0ba9bb287d7b0b30e92d482bbf97d25171ad6deb1b5fd7f3352e7",
+            "version": "sha256:f127d2cfa32abe95c384811abb5dd8e80fb060741f47d201333b47693bd66b72",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/nf-dm-response.json",
+            "bytes": 5923
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/independentFixedPatternSeed",
+                "target": "FFDetector.independentFixedPatternSeed"
+              },
+              {
+                "pointer": "/values/fixedPatternSeed",
+                "target": "FFDetector.fixedPatternSeed"
+              },
+              {
+                "pointer": "/values/qe",
+                "target": "FFDetector.qe"
+              },
+              {
+                "pointer": "/values/fullWell_e",
+                "target": "FFDetector.fullWell_e"
+              },
+              {
+                "pointer": "/values/readNoise_e",
+                "target": "FFDetector.readNoise_e"
+              },
+              {
+                "pointer": "/values/darkCurrent_e_s",
+                "target": "FFDetector.darkCurrent_e_s"
+              },
+              {
+                "pointer": "/values/nativeAdcBits",
+                "target": "FFDetector.nativeAdcBits"
+              },
+              {
+                "pointer": "/values/adcBiasAdu",
+                "target": "FFDetector.adcBiasAdu"
+              },
+              {
+                "pointer": "/values/prnuSigma",
+                "target": "FFDetector.prnuSigma"
+              },
+              {
+                "pointer": "/values/dsnuSigma_e",
+                "target": "FFDetector.dsnuSigma_e"
+              },
+              {
+                "pointer": "/values/columnFpnSigma",
+                "target": "FFDetector.columnFpnSigma"
+              },
+              {
+                "pointer": "/values/diffusionSigmaPx",
+                "target": "FFDetector.diffusionSigmaPx"
+              }
+            ],
+            "id": "ff-detector",
+            "path": "calibrations/ff-detector.json",
+            "sha256": "a28a0f70c395fdcd9963b3b6c2f7c2a4c9c9d1f41c928767020f26a6871c098d",
+            "version": "sha256:ebd99ba3ec2c22256ca6e66c5244b116105892c8d08b23e7aceb57b68deb32bf",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/ff-detector.json",
+            "bytes": 471
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/referencePlane",
+                "target": "FFWfs.referencePlane"
+              },
+              {
+                "pointer": "/values/calibration",
+                "target": "FFWfs.calibration"
+              },
+              {
+                "pointer": "/values/electronsPerAdu",
+                "target": "FFWfs.electronsPerAdu"
+              },
+              {
+                "pointer": "/values/biasAdu",
+                "target": "FFWfs.biasAdu"
+              },
+              {
+                "pointer": "/values/readNoiseElectrons",
+                "target": "FFWfs.readNoiseElectrons"
+              },
+              {
+                "pointer": "/values/minimumFluxAdu",
+                "target": "FFWfs.minimumFluxAdu"
+              },
+              {
+                "pointer": "/values/enabledSubapertures",
+                "target": "FFWfs.enabledSubapertures"
+              },
+              {
+                "pointer": "/values/referenceX_m",
+                "target": "FFWfs.referenceX_m"
+              },
+              {
+                "pointer": "/values/referenceY_m",
+                "target": "FFWfs.referenceY_m"
+              }
+            ],
+            "id": "ff-wfs",
+            "path": "calibrations/ff-wfs.json",
+            "sha256": "5732b5ecee12e98e30012c3546501fdf2a294e68392a7c4adf0135bb76c229e9",
+            "version": "sha256:911d4186194fea56d471462501a7092b285b0dc73c51308fccaf710ea8db8cff",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/ff-wfs.json",
+            "bytes": 1531
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/referencePlane",
+                "target": "FFEstimate.referencePlane"
+              },
+              {
+                "pointer": "/values/calibration",
+                "target": "FFEstimate.calibration"
+              },
+              {
+                "pointer": "/values/regularization",
+                "target": "FFEstimate.regularization"
+              },
+              {
+                "pointer": "/values/processingLatency_s",
+                "target": "FFEstimate.processingLatency_s"
+              },
+              {
+                "pointer": "/values/reconstructionIdentity",
+                "target": "FFEstimate.reconstructionIdentity"
+              },
+              {
+                "pointer": "/values/response",
+                "target": "FFEstimate.response"
+              }
+            ],
+            "id": "ff-reconstructor",
+            "path": "calibrations/ff-reconstructor.json",
+            "sha256": "5357417a5e4f39027ca8d9499a6ec80b907a92adce1ace09d537a6d23b56227e",
+            "version": "sha256:896fe4510f72e4be36b5b6af69f8700521db655adcd7b0b30233462063738b9b",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/ff-reconstructor.json",
+            "bytes": 11951
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/planes",
+                "target": "FFMapper.planes"
+              },
+              {
+                "pointer": "/values/basisIdentities",
+                "target": "FFMapper.basisIdentities"
+              },
+              {
+                "pointer": "/values/calibrations",
+                "target": "FFMapper.calibrations"
+              },
+              {
+                "pointer": "/values/mirrors",
+                "target": "FFMapper.mirrors"
+              },
+              {
+                "pointer": "/values/sizes",
+                "target": "FFMapper.sizes"
+              },
+              {
+                "pointer": "/values/mirrorBasisIdentities",
+                "target": "FFMapper.mirrorBasisIdentities"
+              },
+              {
+                "pointer": "/values/regularization",
+                "target": "FFMapper.regularization"
+              },
+              {
+                "pointer": "/values/maxAge_s",
+                "target": "FFMapper.maxAge_s"
+              },
+              {
+                "pointer": "/values/reconstructionIdentities",
+                "target": "FFMapper.reconstructionIdentities"
+              },
+              {
+                "pointer": "/values/reference_m",
+                "target": "FFMapper.reference_m"
+              },
+              {
+                "pointer": "/values/response",
+                "target": "FFMapper.response"
+              },
+              {
+                "pointer": "/values/variances_m2",
+                "target": "FFMapper.variances_m2"
+              }
+            ],
+            "id": "ff-dm-response",
+            "path": "calibrations/ff-dm-response.json",
+            "sha256": "8d440880f19d7ff4ac8fb4ccce06971097616841b233370862db26d27ff802bd",
+            "version": "sha256:cd381bf9f82814ce5cb3e7827614b65d453638a4e3927d8b9cdf42c085b4d3bf",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/ff-dm-response.json",
+            "bytes": 5926
+          },
+          {
+            "bindings": [
+              {
+                "target": "PrimaryNominal.filename"
+              }
+            ],
+            "id": "primary-beam-score",
+            "kind": "file",
+            "path": "nominal/primary-beam-score.bin",
+            "sha256": "8eb0492bf244269c4ea2ac80528cf0b1833c0254b1705bc5193190b29e02bec5",
+            "version": "sha256:8eb0492bf244269c4ea2ac80528cf0b1833c0254b1705bc5193190b29e02bec5",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/nominal/primary-beam-score.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [
+              {
+                "target": "NFNominalPupil.filename"
+              }
+            ],
+            "id": "nf-wfs-pupil",
+            "kind": "file",
+            "path": "nominal/nf-wfs-pupil.bin",
+            "sha256": "42bc0de3de6f76745aa5f93a075e2617e7a6289e51eaeb37328ed4ae1445d6be",
+            "version": "sha256:42bc0de3de6f76745aa5f93a075e2617e7a6289e51eaeb37328ed4ae1445d6be",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/nominal/nf-wfs-pupil.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [
+              {
+                "target": "NFNominalBeacon.filename"
+              }
+            ],
+            "id": "nf-beacon-score",
+            "kind": "file",
+            "path": "nominal/nf-beacon-score.bin",
+            "sha256": "36acd219ea052ad17418032dbcb1e89cda8ba36b5aad04712eb82de07095515c",
+            "version": "sha256:36acd219ea052ad17418032dbcb1e89cda8ba36b5aad04712eb82de07095515c",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/nominal/nf-beacon-score.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [
+              {
+                "target": "FFNominalPupil.filename"
+              }
+            ],
+            "id": "ff-wfs-pupil",
+            "kind": "file",
+            "path": "nominal/ff-wfs-pupil.bin",
+            "sha256": "e4bc106c8aff3d74f793a7f080954d795d1cda8dab021a3470d51c66227324bb",
+            "version": "sha256:e4bc106c8aff3d74f793a7f080954d795d1cda8dab021a3470d51c66227324bb",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/nominal/ff-wfs-pupil.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [
+              {
+                "target": "FFNominalBeacon.filename"
+              }
+            ],
+            "id": "ff-beacon-score",
+            "kind": "file",
+            "path": "nominal/ff-beacon-score.bin",
+            "sha256": "ff13c176bee7c6c3d653556f019ca9cf6258d0cf8a3fd7e03ee5e51fa746681d",
+            "version": "sha256:ff13c176bee7c6c3d653556f019ca9cf6258d0cf8a3fd7e03ee5e51fa746681d",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/nominal/ff-beacon-score.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [],
+            "id": "qualified-ff",
+            "path": "calibrations/ff-qualified-unit.json",
+            "sha256": "419ddb17b5f057a6dc9eb2347d6835ba6c9f468959a9fca0a445615c72846093",
+            "version": "sha256:419ddb17b5f057a6dc9eb2347d6835ba6c9f468959a9fca0a445615c72846093",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/ff-qualified-unit.json",
+            "bytes": 258691
+          },
+          {
+            "bindings": [],
+            "id": "qualified-nf",
+            "path": "calibrations/nf-qualified-unit.json",
+            "sha256": "8fa4a89383d94c7bffe62afdec11d39bfc78f856a8db9b07262ecfb778800466",
+            "version": "sha256:8fa4a89383d94c7bffe62afdec11d39bfc78f856a8db9b07262ecfb778800466",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/mcao/calibrations/nf-qualified-unit.json",
+            "bytes": 258743
+          }
+        ],
+        "value_precision": "Native InputParam.ToXMLString writer precision/custom formatter contract; current_value is display-only",
+        "native_xml_value_capture_complete": true,
+        "unresolved_required_references": [
+          {
+            "native_id": "object:Bench",
+            "reference_path": "clock"
+          }
+        ],
+        "default_clock_policy": "Core prepares omitted System.clock",
+        "native_logger_policy": "Observed defaults retained for reload parity comparison"
+      },
+      {
+        "case": "scao",
+        "entrypoint": "AdaptiveOpticsStudy::Configurations::SCAO::AdaptiveOpticsStudy",
+        "design_layout": "AdaptiveOpticsStudy::'Optics Layouts'::'SCAO Testbed'",
+        "source_template": {
+          "path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/template.xml",
+          "sha256": "1780ca65f2dadaf842e5ca510dd9e8382566a8ca973426a76e7347b4be0fef26",
+          "bytes": 92206
+        },
+        "snapshot_path": "/home/bbriscoe/workspace/optics/output/ao-execution-preparation-20261111/scao-native-xml-snapshot.json",
+        "snapshot_sha256": "ac07f57696b5b1e7e7b1abb98fc5e90e6c02a6c0232edf5fec8b5b56c272d1fa",
+        "native_counts": {
+          "systems": 1,
+          "objects": 136,
+          "references": 194,
+          "resources": 3
+        },
+        "configured_attributes": 1429,
+        "references": 159,
+        "simulation_root": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao",
+        "layout_manifest_sha256": "6f7c3abd132421221fdf024723c139c03904024bf5651552ac3e580beda57b38",
+        "assets": [
+          {
+            "bindings": [
+              {
+                "pointer": "/values/independentFixedPatternSeed",
+                "target": "FFDetector.independentFixedPatternSeed"
+              },
+              {
+                "pointer": "/values/fixedPatternSeed",
+                "target": "FFDetector.fixedPatternSeed"
+              },
+              {
+                "pointer": "/values/qe",
+                "target": "FFDetector.qe"
+              },
+              {
+                "pointer": "/values/fullWell_e",
+                "target": "FFDetector.fullWell_e"
+              },
+              {
+                "pointer": "/values/readNoise_e",
+                "target": "FFDetector.readNoise_e"
+              },
+              {
+                "pointer": "/values/darkCurrent_e_s",
+                "target": "FFDetector.darkCurrent_e_s"
+              },
+              {
+                "pointer": "/values/nativeAdcBits",
+                "target": "FFDetector.nativeAdcBits"
+              },
+              {
+                "pointer": "/values/adcBiasAdu",
+                "target": "FFDetector.adcBiasAdu"
+              },
+              {
+                "pointer": "/values/prnuSigma",
+                "target": "FFDetector.prnuSigma"
+              },
+              {
+                "pointer": "/values/dsnuSigma_e",
+                "target": "FFDetector.dsnuSigma_e"
+              },
+              {
+                "pointer": "/values/columnFpnSigma",
+                "target": "FFDetector.columnFpnSigma"
+              },
+              {
+                "pointer": "/values/diffusionSigmaPx",
+                "target": "FFDetector.diffusionSigmaPx"
+              }
+            ],
+            "id": "ff-detector",
+            "path": "calibrations/ff-detector.json",
+            "sha256": "733227b36fe775e671584f3edb5bac224125ad37ec7c52e93516cb8bdb76752b",
+            "version": "sha256:52b7fba80545353108895c6b8da01db2820458addc0c37974ebe6694486812df",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/calibrations/ff-detector.json",
+            "bytes": 471
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/referencePlane",
+                "target": "FFWfs.referencePlane"
+              },
+              {
+                "pointer": "/values/calibration",
+                "target": "FFWfs.calibration"
+              },
+              {
+                "pointer": "/values/electronsPerAdu",
+                "target": "FFWfs.electronsPerAdu"
+              },
+              {
+                "pointer": "/values/biasAdu",
+                "target": "FFWfs.biasAdu"
+              },
+              {
+                "pointer": "/values/readNoiseElectrons",
+                "target": "FFWfs.readNoiseElectrons"
+              },
+              {
+                "pointer": "/values/minimumFluxAdu",
+                "target": "FFWfs.minimumFluxAdu"
+              },
+              {
+                "pointer": "/values/enabledSubapertures",
+                "target": "FFWfs.enabledSubapertures"
+              },
+              {
+                "pointer": "/values/referenceX_m",
+                "target": "FFWfs.referenceX_m"
+              },
+              {
+                "pointer": "/values/referenceY_m",
+                "target": "FFWfs.referenceY_m"
+              }
+            ],
+            "id": "ff-wfs",
+            "path": "calibrations/ff-wfs.json",
+            "sha256": "8c15d8c6c242b1f537566419e6dbc7168b339946f1954a0a4947b50c8c713f66",
+            "version": "sha256:3e00b4b73f7132ea46d2cb7a55ded1a832a56206df02349f0f52ba55f02b2568",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/calibrations/ff-wfs.json",
+            "bytes": 1533
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/referencePlane",
+                "target": "FFEstimate.referencePlane"
+              },
+              {
+                "pointer": "/values/calibration",
+                "target": "FFEstimate.calibration"
+              },
+              {
+                "pointer": "/values/regularization",
+                "target": "FFEstimate.regularization"
+              },
+              {
+                "pointer": "/values/processingLatency_s",
+                "target": "FFEstimate.processingLatency_s"
+              },
+              {
+                "pointer": "/values/reconstructionIdentity",
+                "target": "FFEstimate.reconstructionIdentity"
+              },
+              {
+                "pointer": "/values/response",
+                "target": "FFEstimate.response"
+              }
+            ],
+            "id": "ff-reconstructor",
+            "path": "calibrations/ff-reconstructor.json",
+            "sha256": "336a6d39cdef53cc02e1e7e4d9f112746bde6c2ca7702b9c040b08dfa2e4b48a",
+            "version": "sha256:917cef74bdb4643a6d576a98bce9d7413180fb8e85ec418a7d7cf34d708c3706",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/calibrations/ff-reconstructor.json",
+            "bytes": 11976
+          },
+          {
+            "bindings": [
+              {
+                "pointer": "/values/planes",
+                "target": "FFMapper.planes"
+              },
+              {
+                "pointer": "/values/basisIdentities",
+                "target": "FFMapper.basisIdentities"
+              },
+              {
+                "pointer": "/values/calibrations",
+                "target": "FFMapper.calibrations"
+              },
+              {
+                "pointer": "/values/mirrors",
+                "target": "FFMapper.mirrors"
+              },
+              {
+                "pointer": "/values/sizes",
+                "target": "FFMapper.sizes"
+              },
+              {
+                "pointer": "/values/mirrorBasisIdentities",
+                "target": "FFMapper.mirrorBasisIdentities"
+              },
+              {
+                "pointer": "/values/regularization",
+                "target": "FFMapper.regularization"
+              },
+              {
+                "pointer": "/values/maxAge_s",
+                "target": "FFMapper.maxAge_s"
+              },
+              {
+                "pointer": "/values/reconstructionIdentities",
+                "target": "FFMapper.reconstructionIdentities"
+              },
+              {
+                "pointer": "/values/reference_m",
+                "target": "FFMapper.reference_m"
+              },
+              {
+                "pointer": "/values/response",
+                "target": "FFMapper.response"
+              },
+              {
+                "pointer": "/values/variances_m2",
+                "target": "FFMapper.variances_m2"
+              }
+            ],
+            "id": "ff-dm-response",
+            "path": "calibrations/ff-dm-response.json",
+            "sha256": "8cbe9d640b4e5f7717c438554c7fbbc5d822717fe309018376b3f76069b080e4",
+            "version": "sha256:1cf23d91cd24f571888e8be9def16fdcc0daad4970b2c3f4ca5b9bcf9e3d0360",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/calibrations/ff-dm-response.json",
+            "bytes": 5956
+          },
+          {
+            "bindings": [
+              {
+                "target": "PrimaryNominal.filename"
+              }
+            ],
+            "id": "primary-beam-score",
+            "kind": "file",
+            "path": "nominal/primary-beam-score.bin",
+            "sha256": "f8bb41fba3be9b2153e5d77e7a9a686a251f8840800d57e5494d53a497c45b07",
+            "version": "sha256:f8bb41fba3be9b2153e5d77e7a9a686a251f8840800d57e5494d53a497c45b07",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/nominal/primary-beam-score.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [
+              {
+                "target": "FFNominalPupil.filename"
+              }
+            ],
+            "id": "ff-wfs-pupil",
+            "kind": "file",
+            "path": "nominal/ff-wfs-pupil.bin",
+            "sha256": "98f883b852ccb48871af938868d7d33869c8bcd9ca3077932d963c91b20099cc",
+            "version": "sha256:98f883b852ccb48871af938868d7d33869c8bcd9ca3077932d963c91b20099cc",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/nominal/ff-wfs-pupil.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [
+              {
+                "target": "FFNominalBeacon.filename"
+              }
+            ],
+            "id": "ff-beacon-score",
+            "kind": "file",
+            "path": "nominal/ff-beacon-score.bin",
+            "sha256": "d816d7f0276fad138af3cf5bd2754cbb8c0e37de8ddb7e18add1b888ee37948b",
+            "version": "sha256:d816d7f0276fad138af3cf5bd2754cbb8c0e37de8ddb7e18add1b888ee37948b",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/nominal/ff-beacon-score.bin",
+            "bytes": 13107296
+          },
+          {
+            "bindings": [],
+            "id": "qualified-ff",
+            "path": "calibrations/ff-qualified-unit.json",
+            "sha256": "55f8308704a941aeb58574dfa20504cd192cf36d2d87b73e404bef48842a105b",
+            "version": "sha256:55f8308704a941aeb58574dfa20504cd192cf36d2d87b73e404bef48842a105b",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/scao/calibrations/ff-qualified-unit.json",
+            "bytes": 173504
+          }
+        ],
+        "value_precision": "Native InputParam.ToXMLString writer precision/custom formatter contract; current_value is display-only",
+        "native_xml_value_capture_complete": true,
+        "unresolved_required_references": [
+          {
+            "native_id": "object:Bench",
+            "reference_path": "clock"
+          }
+        ],
+        "default_clock_policy": "Core prepares omitted System.clock",
+        "native_logger_policy": "Observed defaults retained for reload parity comparison"
+      },
+      {
+        "case": "uncorrected",
+        "entrypoint": "AdaptiveOpticsStudy::Configurations::UNCORRECTED::AdaptiveOpticsStudy",
+        "design_layout": "AdaptiveOpticsStudy::'Optics Layouts'::'Uncorrected Testbed'",
+        "source_template": {
+          "path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/uncorrected/template.xml",
+          "sha256": "ef19b0d446c0b833594f828270a73f115b1f72caa8ad1317a3264e2597a137c0",
+          "bytes": 49240
+        },
+        "snapshot_path": "/home/bbriscoe/workspace/optics/output/ao-execution-preparation-20261111/uncorrected-native-xml-snapshot.json",
+        "snapshot_sha256": "a5c3edc4674d3a1a6209ebcdbfa930b66c94dbdf8b0b16c7af23bce5eec768ad",
+        "native_counts": {
+          "systems": 1,
+          "objects": 73,
+          "references": 111,
+          "resources": 1
+        },
+        "configured_attributes": 990,
+        "references": 78,
+        "simulation_root": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/uncorrected",
+        "layout_manifest_sha256": "42ddfcea0a22b52fce93b067a059222a7a01a460738ec7b3a14fcc5d201e14a5",
+        "assets": [
+          {
+            "bindings": [
+              {
+                "target": "PrimaryNominal.filename"
+              }
+            ],
+            "id": "primary-beam-score",
+            "kind": "file",
+            "path": "nominal/primary-beam-score.bin",
+            "sha256": "9eef37371c0653079a6cf54ad499694d563c28ab9a3e814eff6737c416425a9b",
+            "version": "sha256:9eef37371c0653079a6cf54ad499694d563c28ab9a3e814eff6737c416425a9b",
+            "source_path": "/home/bbriscoe/workspace/adaptive_optics_study/output/mcao-study-20261110/studies-final-v1/dm4-wfs500-high/layouts/uncorrected/nominal/primary-beam-score.bin",
+            "bytes": 13107296
+          }
+        ],
+        "value_precision": "Native InputParam.ToXMLString writer precision/custom formatter contract; current_value is display-only",
+        "native_xml_value_capture_complete": true,
+        "unresolved_required_references": [
+          {
+            "native_id": "object:Bench",
+            "reference_path": "clock"
+          }
+        ],
+        "default_clock_policy": "Core prepares omitted System.clock",
+        "native_logger_policy": "Observed defaults retained for reload parity comparison"
+      }
+    ],
+    "source_candidate": {
+      "path": "AdaptiveOpticsStudy.sysml",
+      "sha256": "62ae583e53d1b277a1cc0d3c0e47a77d7202917b83e978f0158772148e866276"
+    },
+    "validation_fixture_seeds": {
+      "enabled": true,
+      "scope": "New Cameo/native configuration validation fixtures only; production HPC campaigns and sealed templates are unchanged.",
+      "algorithm": {
+        "name": "sha256-domain-modulo-int31-v1",
+        "domain": "glue-cameo-validation-seed-v1:",
+        "maximum": 2147483647,
+        "rule": "Preserve source <= INT32_MAX; otherwise SHA256(domain + original XML decimal) interpreted unsigned big-endian modulo INT32_MAX, plus1. Reject collisions."
+      },
+      "seed_mapping": [
+        {
+          "source_decimal": "901",
+          "fixture_decimal": "901"
+        },
+        {
+          "source_decimal": "902",
+          "fixture_decimal": "902"
+        },
+        {
+          "source_decimal": "157325784018476443",
+          "fixture_decimal": "2036395303"
+        },
+        {
+          "source_decimal": "315951250198676469",
+          "fixture_decimal": "472033709"
+        },
+        {
+          "source_decimal": "940529178872384338",
+          "fixture_decimal": "800965039"
+        },
+        {
+          "source_decimal": "1090433738233398318",
+          "fixture_decimal": "886578335"
+        },
+        {
+          "source_decimal": "1171200533439549866",
+          "fixture_decimal": "1825852606"
+        },
+        {
+          "source_decimal": "1210536547548620050",
+          "fixture_decimal": "444096818"
+        },
+        {
+          "source_decimal": "1317459139370686730",
+          "fixture_decimal": "1809344153"
+        },
+        {
+          "source_decimal": "1445131984195688127",
+          "fixture_decimal": "1793335693"
+        },
+        {
+          "source_decimal": "1763799852461823670",
+          "fixture_decimal": "1981597103"
+        },
+        {
+          "source_decimal": "1814894856717261771",
+          "fixture_decimal": "299410577"
+        },
+        {
+          "source_decimal": "2507182399188347825",
+          "fixture_decimal": "1742318228"
+        },
+        {
+          "source_decimal": "2574981939856082321",
+          "fixture_decimal": "1988320603"
+        },
+        {
+          "source_decimal": "2713971432293088934",
+          "fixture_decimal": "1185965689"
+        },
+        {
+          "source_decimal": "2771699681814123662",
+          "fixture_decimal": "136785556"
+        },
+        {
+          "source_decimal": "3762574877582700065",
+          "fixture_decimal": "1377683369"
+        },
+        {
+          "source_decimal": "3921974046482109605",
+          "fixture_decimal": "1107415750"
+        },
+        {
+          "source_decimal": "4058397215400600135",
+          "fixture_decimal": "1481459771"
+        },
+        {
+          "source_decimal": "4370695225194661738",
+          "fixture_decimal": "1772016065"
+        },
+        {
+          "source_decimal": "4423750636442964116",
+          "fixture_decimal": "771391373"
+        },
+        {
+          "source_decimal": "5554553505055559527",
+          "fixture_decimal": "1308002606"
+        },
+        {
+          "source_decimal": "5577136315864494028",
+          "fixture_decimal": "372076351"
+        },
+        {
+          "source_decimal": "5745764600218487974",
+          "fixture_decimal": "748456251"
+        },
+        {
+          "source_decimal": "6456831900524102339",
+          "fixture_decimal": "2045845448"
+        },
+        {
+          "source_decimal": "6663079995006554797",
+          "fixture_decimal": "1171269086"
+        },
+        {
+          "source_decimal": "6926872519643859412",
+          "fixture_decimal": "702799443"
+        },
+        {
+          "source_decimal": "7079006752639807988",
+          "fixture_decimal": "3800573"
+        },
+        {
+          "source_decimal": "7593295069852588393",
+          "fixture_decimal": "1808337325"
+        },
+        {
+          "source_decimal": "7868753138538645445",
+          "fixture_decimal": "1962628281"
+        },
+        {
+          "source_decimal": "7946357028400642764",
+          "fixture_decimal": "1797996419"
+        },
+        {
+          "source_decimal": "7968440325577027393",
+          "fixture_decimal": "2065555363"
+        },
+        {
+          "source_decimal": "7986117138827233144",
+          "fixture_decimal": "750172397"
+        },
+        {
+          "source_decimal": "8343126484504286865",
+          "fixture_decimal": "627317189"
+        },
+        {
+          "source_decimal": "8955443503739123733",
+          "fixture_decimal": "399344819"
+        },
+        {
+          "source_decimal": "8987721406129370726",
+          "fixture_decimal": "1158668804"
+        },
+        {
+          "source_decimal": "9211748829192409477",
+          "fixture_decimal": "1029702643"
+        }
+      ],
+      "assignments": 105,
+      "changed_assignments": 102,
+      "preserved_assignments": 3,
+      "unique_source_values": 37,
+      "mapping_collision_count": 0,
+      "original_candidate_sha256": "ae42f5beb97c9548da797be3c26c61f44cdaebb89dc6720619b41ee1928e7de6",
+      "candidate_non_seed_sha256": "b6a35317aedc1c2b0194b8a8b354931303b8f991d2cd09f82e149807d4cfcb9f",
+      "manifest": {
+        "path": "/home/bbriscoe/workspace/optics/output/ao-in-place-integration-20261113/seed-fixtures-20261114/seed-fixtures.json",
+        "sha256": "765b43b591119aa74999b0501554715403968ca5f3d7f32e5dca7bc6273be075"
+      },
+      "prior_native_root_seed_capture_discrepancies": [
+        {
+          "case": "mcao",
+          "instance_name": "AdaptiveOpticsStudy",
+          "input": "seed",
+          "previous_candidate_decimal": "4294967295",
+          "line": 15,
+          "sysml_feature_path": "McaoStudy::Configurations::MCAO::McaoStudy::seed",
+          "source_decimal": "2771699681814123662",
+          "native_feature_path": "AdaptiveOpticsStudy.seed",
+          "fixture_decimal": "136785556",
+          "changed": true
+        },
+        {
+          "case": "scao",
+          "instance_name": "AdaptiveOpticsStudy",
+          "input": "seed",
+          "previous_candidate_decimal": "4294967295",
+          "line": 2712,
+          "sysml_feature_path": "McaoStudy::Configurations::SCAO::McaoStudy::seed",
+          "source_decimal": "2771699681814123662",
+          "native_feature_path": "AdaptiveOpticsStudy.seed",
+          "fixture_decimal": "136785556",
+          "changed": true
+        },
+        {
+          "case": "uncorrected",
+          "instance_name": "AdaptiveOpticsStudy",
+          "input": "seed",
+          "previous_candidate_decimal": "4294967295",
+          "line": 4583,
+          "sysml_feature_path": "McaoStudy::Configurations::UNCORRECTED::McaoStudy::seed",
+          "source_decimal": "2771699681814123662",
+          "native_feature_path": "AdaptiveOpticsStudy.seed",
+          "fixture_decimal": "136785556",
+          "changed": true
+        }
+      ],
+      "production_changes": 0,
+      "native_type_changes": 0,
+      "physics_parameter_changes": 0,
+      "canonical_non_seed_sha256": "7ca73668026c8ddf0828fda7d790f4936e18e6869f8dfec1a640b3e0455a123c"
+    },
+    "original_design_export_sha256": "cee836f14805f5482301b78214b6457e94b92cf697e7e63b6380eb98d9a4f13d",
+    "original_design_export_is_historical": true,
+    "namespace_alignment": {
+      "mapping": {
+        "GlueOptics": "glueoptics",
+        "GlueModels": "gluemodels",
+        "AdaptiveOpticsStudy": "McaoStudy"
+      },
+      "scope": "Semantic package renaming only; native values, calibrations and seeds were not changed by this alignment.",
+      "component_import_correction": {
+        "old": "McaoStudy::'Optics Components'::*",
+        "new": "glueoptics::Optics::*",
+        "occurrences": 2,
+        "native_values_changed": false,
+        "seed_values_changed": false
+      },
+      "nominal_uri_expression_alignment": {
+        "count": 9,
+        "policy": "Use the exact previously associated concrete study resource URI; reusable components do not depend on the study type.",
+        "literal_inputs_unchanged": true,
+        "seed_assignments_unchanged": true,
+        "native_reference_targets_unchanged": true
+      }
+    },
+    "current_study_namespace": "AdaptiveOpticsStudy",
+    "study_namespace_rename": {
+      "old": "McaoStudy",
+      "new": "AdaptiveOpticsStudy",
+      "scope": "Source namespace only; the native project rename is qualified separately.",
+      "native_values_changed": false,
+      "seed_values_changed": false
+    }
+  }
+}

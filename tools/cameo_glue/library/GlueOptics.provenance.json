@@ -1,0 +1,1608 @@
+{
+  "schema": "glue-cameo-source-aligned-catalog-v1",
+  "authoring_working_copy": true,
+  "live_cameo_reorganization_verified": false,
+  "saved_native_source_verified": false,
+  "native_instance_export_verified": false,
+  "source_candidate": {
+    "path": "GlueOptics.sysml",
+    "sha256": "1182477cdb5850c321d3433357849228a631712ff0208463f0a73ee0911e6273"
+  },
+  "core_version": "2026.11.1",
+  "definitions": 199,
+  "components": [
+    {
+      "native_type": "Api::Optics::LensSettingsSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/LensSettings.hpp",
+      "sysml_type": "glueoptics::OpticsApi::LensSettingsSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::OpticalCalibrationSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/OpticalCalibration.hpp",
+      "sysml_type": "glueoptics::OpticsApi::OpticalCalibrationSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::SpectralResponse",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/SpectralResponse.hpp",
+      "sysml_type": "glueoptics::OpticsApi::SpectralResponse",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::Dichroic",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/Dichroic.hpp",
+      "sysml_type": "glueoptics::OpticsApi::Dichroic",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ThermalMaterial",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMaterial.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ThermalMaterial",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::PrescribedFlow",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalFlow.hpp",
+      "sysml_type": "glueoptics::OpticsApi::PrescribedFlow",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ThermalDepositMapping",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ThermalDepositMapping",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ThermalDepositSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ThermalDepositSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ThermalSourceProvider",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ThermalSourceProvider",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ThermalMedium",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ThermalMedium",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ThermalView",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ThermalView",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::PhaseRealization",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/PhaseRealization.hpp",
+      "sysml_type": "glueoptics::OpticsApi::PhaseRealization",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::PhasePerturbation",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/PhasePerturbation.hpp",
+      "sysml_type": "glueoptics::OpticsApi::PhasePerturbation",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::FftSolver",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/FftSolver.hpp",
+      "sysml_type": "glueoptics::OpticsApi::FftSolver",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::SlopeSensor",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/WavefrontSensor.hpp",
+      "sysml_type": "glueoptics::OpticsApi::SlopeSensor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::FieldMetricSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/FieldMetrics.hpp",
+      "sysml_type": "glueoptics::OpticsApi::FieldMetricSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::OpticalExposureSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/OpticalExposureSource.hpp",
+      "sysml_type": "glueoptics::OpticsApi::OpticalExposureSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::MeasurementAuditSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ExposureAudit.hpp",
+      "sysml_type": "glueoptics::OpticsApi::MeasurementAuditSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::WavefrontAuditSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ExposureAudit.hpp",
+      "sysml_type": "glueoptics::OpticsApi::WavefrontAuditSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::CentroidPrescriptionSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ExposureAudit.hpp",
+      "sysml_type": "glueoptics::OpticsApi::CentroidPrescriptionSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::LensSettings",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/LensSettings.hpp",
+      "sysml_type": "glueoptics::Optics::LensSettings",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ConstantLensSettings",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/LensSettings.hpp",
+      "sysml_type": "glueoptics::Optics::ConstantLensSettings",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::TableDrivenLensSettings",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/LensSettings.hpp",
+      "sysml_type": "glueoptics::Optics::TableDrivenLensSettings",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::AdjustableThinLens",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/AdjustableThinLens.hpp",
+      "sysml_type": "glueoptics::Optics::AdjustableThinLens",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::OpticalCalibrationGuard",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/OpticalCalibrationGuard.hpp",
+      "sysml_type": "glueoptics::Optics::OpticalCalibrationGuard",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::IdealDichroicResponse",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/SpectralResponse.hpp",
+      "sysml_type": "glueoptics::Optics::IdealDichroicResponse",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::TabulatedSpectralResponse",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/SpectralResponse.hpp",
+      "sysml_type": "glueoptics::Optics::TabulatedSpectralResponse",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PortSpectralResponse",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/SpectralResponse.hpp",
+      "sysml_type": "glueoptics::Optics::PortSpectralResponse",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::DichroicBeamSplitter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/Dichroic.hpp",
+      "sysml_type": "glueoptics::Optics::DichroicBeamSplitter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::DichroicFieldOutput",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/Dichroic.hpp",
+      "sysml_type": "glueoptics::Optics::DichroicFieldOutput",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::SpectralPhysicalCamera",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/SpectralPhysicalCamera.hpp",
+      "sysml_type": "glueoptics::Optics::SpectralPhysicalCamera",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ConstantThermalMaterial",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThermalMaterial.hpp",
+      "sysml_type": "glueoptics::Optics::ConstantThermalMaterial",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::UniformThermalFlow",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThermalFlow.hpp",
+      "sysml_type": "glueoptics::Optics::UniformThermalFlow",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::LayeredThermalMedium",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::Optics::LayeredThermalMedium",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::AlignedThermalView",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::Optics::AlignedThermalView",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ThermalHeatingAccumulator",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThermalHeatingAccumulator.hpp",
+      "sysml_type": "glueoptics::Optics::ThermalHeatingAccumulator",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::AbsorbingThermalSlice",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/AbsorbingThermalSlice.hpp",
+      "sysml_type": "glueoptics::Optics::AbsorbingThermalSlice",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ThermalFrameWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThermalFrameWriter.hpp",
+      "sysml_type": "glueoptics::Optics::ThermalFrameWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::StaticFieldSource",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/StaticFieldSource.hpp",
+      "sysml_type": "glueoptics::Optics::StaticFieldSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FieldWindow",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FieldWindow.hpp",
+      "sysml_type": "glueoptics::Optics::FieldWindow",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FourierGridRefinement",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FourierGridRefinement.hpp",
+      "sysml_type": "glueoptics::Optics::FourierGridRefinement",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::OpticalAttenuator",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/OpticalAttenuator.hpp",
+      "sysml_type": "glueoptics::Optics::OpticalAttenuator",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::TabulatedInfluenceBasis",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/TabulatedInfluenceBasis.hpp",
+      "sysml_type": "glueoptics::Optics::TabulatedInfluenceBasis",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FieldWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FieldWriter.hpp",
+      "sysml_type": "glueoptics::Optics::FieldWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::CameraFrameWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/CameraFrameWriter.hpp",
+      "sysml_type": "glueoptics::Optics::CameraFrameWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::WavefrontFrameWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/WavefrontFrameWriter.hpp",
+      "sysml_type": "glueoptics::Optics::WavefrontFrameWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::MirrorSurfaceWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/MirrorSurfaceWriter.hpp",
+      "sysml_type": "glueoptics::Optics::MirrorSurfaceWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FieldSource",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FieldSource.hpp",
+      "sysml_type": "glueoptics::Optics::FieldSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::LaserSource",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/LaserSource.hpp",
+      "sysml_type": "glueoptics::Optics::LaserSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::GaussianLaserSource",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/GaussianLaserSource.hpp",
+      "sysml_type": "glueoptics::Optics::GaussianLaserSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::BeamPropagation",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/BeamPropagation.hpp",
+      "sysml_type": "glueoptics::Optics::BeamPropagation",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FresnelPropagation",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FresnelPropagation.hpp",
+      "sysml_type": "glueoptics::Optics::FresnelPropagation",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FresnelFFTPropagation",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FresnelFFTPropagation.hpp",
+      "sysml_type": "glueoptics::Optics::FresnelFFTPropagation",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ScaledFresnelPropagation",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ScaledFresnelPropagation.hpp",
+      "sysml_type": "glueoptics::Optics::ScaledFresnelPropagation",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ThinLens",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ThinLens.hpp",
+      "sysml_type": "glueoptics::Optics::ThinLens",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::BeamSplitter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/BeamSplitter.hpp",
+      "sysml_type": "glueoptics::Optics::BeamSplitter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::BeamSplitterOutput",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/BeamSplitter.hpp",
+      "sysml_type": "glueoptics::Optics::BeamSplitterOutput",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PhaseScreen",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PhaseScreen.hpp",
+      "sysml_type": "glueoptics::Optics::PhaseScreen",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::VonKarmanPhaseScreen",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/VonKarmanPhaseScreen.hpp",
+      "sysml_type": "glueoptics::Optics::VonKarmanPhaseScreen",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PhaseScreenView",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PhaseScreenView.hpp",
+      "sysml_type": "glueoptics::Optics::PhaseScreenView",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ScreenMotion",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ScreenMotion.hpp",
+      "sysml_type": "glueoptics::Optics::ScreenMotion",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ConstantScreenMotion",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ScreenMotion.hpp",
+      "sysml_type": "glueoptics::Optics::ConstantScreenMotion",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::VelocityHistoryMotion",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ScreenMotion.hpp",
+      "sysml_type": "glueoptics::Optics::VelocityHistoryMotion",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::CameraModel",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/CameraModel.hpp",
+      "sysml_type": "glueoptics::Optics::CameraModel",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PhysicalCamera",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PhysicalCamera.hpp",
+      "sysml_type": "glueoptics::Optics::PhysicalCamera",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::DetectorCore",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/DetectorCore.hpp",
+      "sysml_type": "glueoptics::Optics::DetectorCore",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::LensletGeometry",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/LensletArray.hpp",
+      "sysml_type": "glueoptics::Optics::LensletGeometry",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::LensletArray",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/LensletArray.hpp",
+      "sysml_type": "glueoptics::Optics::LensletArray",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::WavefrontSensor",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/WavefrontSensor.hpp",
+      "sysml_type": "glueoptics::Optics::WavefrontSensor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ShackHartmannWfs",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ShackHartmannWfs.hpp",
+      "sysml_type": "glueoptics::Optics::ShackHartmannWfs",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PhaseReconstructor",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PhaseReconstructor.hpp",
+      "sysml_type": "glueoptics::Optics::PhaseReconstructor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::WeightedLeastSquaresReconstructor",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PhaseReconstructor.hpp",
+      "sysml_type": "glueoptics::Optics::WeightedLeastSquaresReconstructor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::WavefrontBasis",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/WavefrontBasis.hpp",
+      "sysml_type": "glueoptics::Optics::WavefrontBasis",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PolynomialWavefrontBasis",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/WavefrontBasis.hpp",
+      "sysml_type": "glueoptics::Optics::PolynomialWavefrontBasis",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ZernikeWavefrontBasis",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/WavefrontBasis.hpp",
+      "sysml_type": "glueoptics::Optics::ZernikeWavefrontBasis",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::GaussianInfluenceBasis",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/WavefrontBasis.hpp",
+      "sysml_type": "glueoptics::Optics::GaussianInfluenceBasis",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::MirrorCommandSource",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::Optics::MirrorCommandSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ScheduledMirrorCommands",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::Optics::ScheduledMirrorCommands",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::CommandMapper",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::Optics::CommandMapper",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::LinearCommandMapper",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::Optics::LinearCommandMapper",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::IntegralMirrorController",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::Optics::IntegralMirrorController",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::MirrorSurface",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/DeformableMirror.hpp",
+      "sysml_type": "glueoptics::Optics::MirrorSurface",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FirstOrderMirrorSurface",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/DeformableMirror.hpp",
+      "sysml_type": "glueoptics::Optics::FirstOrderMirrorSurface",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::DeformableMirror",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/DeformableMirror.hpp",
+      "sysml_type": "glueoptics::Optics::DeformableMirror",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FieldMetrics",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FieldMetrics.hpp",
+      "sysml_type": "glueoptics::Optics::FieldMetrics",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::NativeFieldMetrics",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FieldMetrics.hpp",
+      "sysml_type": "glueoptics::Optics::NativeFieldMetrics",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FieldMetricsWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FieldMetrics.hpp",
+      "sysml_type": "glueoptics::Optics::FieldMetricsWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PowerMeter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PowerMeter.hpp",
+      "sysml_type": "glueoptics::Optics::PowerMeter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::IdealPowerMeter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PowerMeter.hpp",
+      "sysml_type": "glueoptics::Optics::IdealPowerMeter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::SHMeasurementAudit",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ExposureAudit.hpp",
+      "sysml_type": "glueoptics::Optics::SHMeasurementAudit",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::WavefrontExposureAudit",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ExposureAudit.hpp",
+      "sysml_type": "glueoptics::Optics::WavefrontExposureAudit",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ExposureAuditWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ExposureAudit.hpp",
+      "sysml_type": "glueoptics::Optics::ExposureAuditWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::FftSolverCufft",
+      "owning_cmake_target": "OpticsCuda",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FftSolverCufft.hpp",
+      "sysml_type": "glueoptics::OpticsCuda::FftSolverCufft",
+      "native_library": "OpticsCuda"
+    },
+    {
+      "native_type": "Optics::FftSolverFftw",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/FftSolverFftw.hpp",
+      "sysml_type": "glueoptics::Optics::FftSolverFftw",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PinnedNominalFieldSource",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PinnedNominalFieldSource.hpp",
+      "sysml_type": "glueoptics::Optics::PinnedNominalFieldSource",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::FieldSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/FieldSource.hpp",
+      "sysml_type": "glueoptics::OpticsApi::FieldSourceApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::LaserSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/LaserSource.hpp",
+      "sysml_type": "glueoptics::OpticsApi::LaserSourceApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::BeamPropagation",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/BeamPropagation.hpp",
+      "sysml_type": "glueoptics::OpticsApi::BeamPropagationApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::CameraModel",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/CameraModel.hpp",
+      "sysml_type": "glueoptics::OpticsApi::CameraModelApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::DetectorCore",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/DetectorCore.hpp",
+      "sysml_type": "glueoptics::OpticsApi::DetectorCoreApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::LensletGeometry",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/LensletGeometry.hpp",
+      "sysml_type": "glueoptics::OpticsApi::LensletGeometryApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::BeamSplitter",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/BeamSplitter.hpp",
+      "sysml_type": "glueoptics::OpticsApi::BeamSplitterApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::ScreenMotion",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ScreenMotion.hpp",
+      "sysml_type": "glueoptics::OpticsApi::ScreenMotionApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::WavefrontSensor",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/WavefrontSensor.hpp",
+      "sysml_type": "glueoptics::OpticsApi::WavefrontSensorApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::PhaseReconstructor",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/PhaseReconstructor.hpp",
+      "sysml_type": "glueoptics::OpticsApi::PhaseReconstructorApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::WavefrontBasis",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/WavefrontBasis.hpp",
+      "sysml_type": "glueoptics::OpticsApi::WavefrontBasisApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::MirrorCommandSource",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::OpticsApi::MirrorCommandSourceApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::CommandMapper",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::OpticsApi::CommandMapperApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::MirrorSurface",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/MirrorControl.hpp",
+      "sysml_type": "glueoptics::OpticsApi::MirrorSurfaceApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Api::Optics::PowerMeter",
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/PowerMeter.hpp",
+      "sysml_type": "glueoptics::OpticsApi::PowerMeterApi",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "glue::optics::api::motion::Actuator",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/motion/Actuator.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::motion::ActuatorApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::motion::AngularActuator",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/motion/AngularActuator.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::motion::AngularActuatorApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::motion::AngularPositioner",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/motion/AngularPositioner.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::motion::AngularPositionerApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::Bench",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/Bench.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::BenchApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::BenchComponent",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/BenchComponent.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::BenchComponentApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::DetectorReadout",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/DetectorReadout.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::DetectorReadoutApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::FieldSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/FieldSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::FieldSourceApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::ImageFormation",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/ImageFormation.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::ImageFormationApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::OpticElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/OpticElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::OpticElementApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::OpticalResponseProvider",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/OpticalResponseProvider.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::OpticalResponseProviderApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::PreviewSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/PreviewSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::PreviewSourceApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::PupilSampledSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/PupilSampledSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::PupilSampledSourceApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::control::ScalarSignal",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/control/ScalarSignal.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::control::ScalarSignalApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::Source",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/Source.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::SourceApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::SpatialStateProvider",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/SpatialStateProvider.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::SpatialStateProviderApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::TraceResults",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/TraceResults.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::TraceResultsApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::TrackProvider",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/TrackProvider.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::TrackProviderApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::TrackingReadout",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/TrackingReadout.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::TrackingReadoutApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::ActuatorController",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/ActuatorController.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::ActuatorController",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::AngularActuatorController",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/AngularActuatorController.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::AngularActuatorController",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::IntegralController",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/IntegralController.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::IntegralController",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::LinearCombinationSignal",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/LinearCombinationSignal.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::LinearCombinationSignal",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::MotionModeAllocator",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/MotionModeAllocator.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::MotionModeAllocator",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::PlacedElementBase",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/PlacedElementBase.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::PlacedElementBase",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::AttachedFrame",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/AttachedFrame.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::AttachedFrame",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::FirstOrderActuator",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/FirstOrderActuator.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::FirstOrderActuator",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::FsmModel",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/FsmModel.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::FsmModel",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::GimbalFrame",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/GimbalFrame.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::GimbalFrame",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::LinearStage",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/LinearStage.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::LinearStage",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::Mount",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/Mount.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::Mount",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::StageBase",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/StageBase.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::StageBase",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TipTiltStage",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TipTiltStage.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TipTiltStage",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::integrations::models::PlatformStateProvider",
+      "owning_cmake_target": "glue_optics_models",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/models/PlatformStateProvider.hpp",
+      "sysml_type": "glueoptics::glue_optics_models::PlatformStateProvider",
+      "native_library": "glue_optics_models"
+    },
+    {
+      "native_type": "glue::optics::integrations::models::SimpleIrImageFormationAdapter",
+      "owning_cmake_target": "glue_optics_models",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/models/SimpleIrImageFormationAdapter.hpp",
+      "sysml_type": "glueoptics::glue_optics_models::SimpleIrImageFormationAdapter",
+      "native_library": "glue_optics_models"
+    },
+    {
+      "native_type": "glue::optics::integrations::models::TrackSensorAdapter",
+      "owning_cmake_target": "glue_optics_models",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/models/TrackSensorAdapter.hpp",
+      "sysml_type": "glueoptics::glue_optics_models::TrackSensorAdapter",
+      "native_library": "glue_optics_models"
+    },
+    {
+      "native_type": "glue::optics::objects::AnnularVolumeElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/AnnularVolumeElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::AnnularVolumeElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::ApertureStopElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/ApertureStopElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::ApertureStopElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::Bench",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/Bench.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::Bench",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::CadElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/CadElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::CadElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::CircularFrustumElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/CircularFrustumElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::CircularFrustumElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::DetectorElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DetectorElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DetectorElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::DiodeElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DiodeElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DiodeElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::DoubletElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DoubletElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DoubletElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::LensElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/LensElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::LensElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::MirrorElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/MirrorElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::MirrorElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::OapElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/OapElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::OapElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::ParaxialLensElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/ParaxialLensElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::ParaxialLensElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::PellicleElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/PellicleElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::PellicleElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::RectangularVolumeElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/RectangularVolumeElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::RectangularVolumeElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::SurfaceOpticElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/SurfaceOpticElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::SurfaceOpticElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::VolumeSingleElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/VolumeSingleElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::VolumeSingleElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::WedgeElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/WedgeElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::WedgeElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TabulatedOpticalResponse",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TabulatedOpticalResponse.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TabulatedOpticalResponse",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::DetectorErrorSignal",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DetectorErrorSignal.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DetectorErrorSignal",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::DetectorReadout",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DetectorReadout.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DetectorReadout",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TrackingReadout",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TrackingReadout.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TrackingReadout",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::ImageFormationProbe",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/ImageFormationProbe.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::ImageFormationProbe",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TraceBundleWriter",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TraceBundleWriter.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TraceBundleWriter",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TraceRunWriter",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TraceRunWriter.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TraceRunWriter",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TraceSim",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TraceSim.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TraceSim",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TrackStateProvider",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TrackStateProvider.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TrackStateProvider",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::FiniteRangeSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/FiniteRangeSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::FiniteRangeSource",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::FramedSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/FramedSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::FramedSource",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::GaussianSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/GaussianSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::GaussianSource",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::GeometricSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/GeometricSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::GeometricSource",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::SteeredSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/SteeredSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::SteeredSource",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::TopHatSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/TopHatSource.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::TopHatSource",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::GaussianEmissionSource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/GaussianEmission.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::GaussianEmissionSourceApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::api::DetectorGeometrySource",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/api/DetectorGeometry.hpp",
+      "sysml_type": "glueoptics::glue_optics::api::DetectorGeometrySourceApi",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::GaussianEmitter",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/GaussianEmitter.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::GaussianEmitter",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::objects::DetectorGeometry",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DetectorGeometry.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DetectorGeometry",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::DeformableMirrorElement",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/DeformableMirrorElement.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::DeformableMirrorElement",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::objects::GaussianRayEmission",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/GaussianRayEmission.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::GaussianRayEmission",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::GaussianWaveEmission",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/GaussianWaveEmission.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::GaussianWaveEmission",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::objects::DetectorGeometryElement",
+      "owning_cmake_target": "glue_optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/objects/DetectorGeometryElement.hpp",
+      "sysml_type": "glueoptics::glue_optics::objects::DetectorGeometryElement",
+      "native_library": "glue_optics"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::DetectorGeometryCore",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/DetectorGeometryCore.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::DetectorGeometryCore",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::DetectorGeometryCamera",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/DetectorGeometryCamera.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::DetectorGeometryCamera",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::DeformableMirrorReflection",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/DeformableMirrorReflection.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::DeformableMirrorReflection",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::SpectralOpticalResponse",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/SpectralOpticalResponse.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::SpectralOpticalResponse",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::LensWavePropagation",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/LensWavePropagation.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::LensWavePropagation",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::LensPupilPropagation",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/LensPupilPropagation.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::LensPupilPropagation",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "glue::optics::integrations::wave::objects::ResolvedOpticElement",
+      "owning_cmake_target": "glue_optics_wave_bridge",
+      "source_repository": "optics",
+      "source_header": "src/glue/optics/integrations/wave/objects/ResolvedOpticElement.hpp",
+      "sysml_type": "glueoptics::glue_optics_wave_bridge::objects::ResolvedOpticElement",
+      "native_library": "glue_optics_wave_bridge"
+    },
+    {
+      "native_type": "Optics::CalibratedImageReconstructor",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/CalibratedImageReconstructor.hpp",
+      "sysml_type": "glueoptics::Optics::CalibratedImageReconstructor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::CoherentImageReconstructor",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/CoherentImageReconstructor.hpp",
+      "sysml_type": "glueoptics::Optics::CoherentImageReconstructor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::ProjectedPhaseReconstructor",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/ProjectedPhaseReconstructor.hpp",
+      "sysml_type": "glueoptics::Optics::ProjectedPhaseReconstructor",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::CalibrationResponseWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/CalibrationResponseWriter.hpp",
+      "sysml_type": "glueoptics::Optics::CalibrationResponseWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::PhaseScreenWriter",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/PhaseScreenWriter.hpp",
+      "sysml_type": "glueoptics::Optics::PhaseScreenWriter",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": "Optics::RecordedFieldSequence",
+      "owning_cmake_target": "Optics",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/optics/RecordedFieldSequence.hpp",
+      "sysml_type": "glueoptics::Optics::RecordedFieldSequence",
+      "native_library": "Optics"
+    },
+    {
+      "native_type": null,
+      "owning_cmake_target": "OpticsApi",
+      "source_repository": "optics",
+      "source_header": "src/glue/models/api/optics/ThermalMedium.hpp",
+      "sysml_type": "glueoptics::OpticsApi::AlignedThermalMapping",
+      "native_library": ""
+    }
+  ],
+  "ownership_map": "source-ownership.json"
+}

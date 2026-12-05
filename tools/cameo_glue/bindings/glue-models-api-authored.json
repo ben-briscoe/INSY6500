@@ -1,0 +1,3966 @@
+{
+  "schema": "glue-cameo-authored-types-v1",
+  "source_model": {
+    "uri": "../library/GlueModels.sysml",
+    "sha256": "b58c710613b671a54bf068c78c80e6cde349bb72f83a7a7d6e6d7de750e1940e"
+  },
+  "binding": {
+    "schema": "glue-cameo-library-v1",
+    "library_id": "org.radiance.glue.models.api",
+    "version": "2026.11.1",
+    "core_contract_version": "2026.11.1",
+    "sysml_root": "gluemodels",
+    "description": "Models component contracts used by the Optics integration, sourced from the selected Models 2026.11.0 installation. Direct public inheritance and all native inputs/references in this declared component slice are represented; this is not the complete Models repository catalog.",
+    "dependencies": [
+      {
+        "library_id": "org.radiance.glue.core",
+        "version": "2026.11.1"
+      }
+    ],
+    "definitions": [
+      {
+        "sysml_type": "gluemodels::Api::sensor::ModelsCameraApi",
+        "native_type": "glue::models::api::sensor::Camera",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/sensor/Camera.hpp",
+          "sha256": "6da76bdab6a08bbc452986af20f0861d9ec1fc84839a18346e23087c33ee5880",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "GetHeight": {
+            "role": "api-signature",
+            "reason": "virtual std::uint32_t GetHeight() const"
+          },
+          "GetWidth": {
+            "role": "api-signature",
+            "reason": "virtual std::uint32_t GetWidth() const"
+          },
+          "GetIfov": {
+            "role": "api-signature",
+            "reason": "virtual double GetIfov() const"
+          },
+          "SetIfov": {
+            "role": "api-signature",
+            "reason": "virtual bool SetIfov( double ifov )"
+          },
+          "GetFocalLength": {
+            "role": "api-signature",
+            "reason": "virtual double GetFocalLength() const"
+          },
+          "GetPixelPitch": {
+            "role": "api-signature",
+            "reason": "virtual double GetPixelPitch() const"
+          },
+          "GetFov": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector2d GetFov() const"
+          },
+          "GetImageRotation": {
+            "role": "api-signature",
+            "reason": "virtual double GetImageRotation() const"
+          },
+          "SetImageRotation": {
+            "role": "api-signature",
+            "reason": "virtual bool SetImageRotation( double imageRotation )"
+          },
+          "GetBoresight": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector2d GetBoresight() const"
+          },
+          "SetBoresight": {
+            "role": "api-signature",
+            "reason": "virtual bool SetBoresight( const LinAlg::Vector2d& boresight )"
+          },
+          "GetFrame": {
+            "role": "api-signature",
+            "reason": "virtual const std::vector<std::uint8_t>& GetFrame() const = 0"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Api::platform::ModelsPlatformApi",
+        "native_type": "glue::models::api::Platform",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/platform/Platform.hpp",
+          "sha256": "9c15881082e0185f3e651d9b1e2cbf093e8eaacc26b372c019be7368657f30e5",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "GetBodyFrameConv": {
+            "role": "api-signature",
+            "reason": "virtual ::glue::BodyFrame_e GetBodyFrameConv() const"
+          },
+          "GetRefLLA": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetRefLLA() const"
+          },
+          "GetRefECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetRefECEF() const"
+          },
+          "GetPosECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetPosECEF() const"
+          },
+          "GetVelECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetVelECEF() const"
+          },
+          "GetAccECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetAccECEF() const"
+          },
+          "GetOriECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetOriECEF() const"
+          },
+          "GetAngularVelECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetAngularVelECEF() const"
+          },
+          "GetRotmBodyFromECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Matrix3d GetRotmBodyFromECEF( const ::glue::BodyFrame_e conv = ::glue::BodyFrame::RPY )"
+          },
+          "GetGeometryAsset": {
+            "role": "api-signature",
+            "reason": "virtual const ::glue::models::api::common::GeometryAsset& GetGeometryAsset() const"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::camera::effects::ModelsSimpleIrFrameEffectApi",
+        "native_type": "glue::models::sensor::SimpleIrFrameEffect",
+        "role": "api",
+        "library": "Sensor",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/camera/effects/SimpleIrEffect.hpp",
+          "sha256": "e0a56a49a9b54e41fd9f0b736fc132478ce5fbf2af04ae4357311b6a5c4dd171",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "ApplyFrameEffect": {
+            "role": "api-signature",
+            "reason": "virtual void ApplyFrameEffect( cv::Mat& image ) = 0"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Api::sensor::ModelsTrackSensorApi",
+        "native_type": "glue::models::api::sensor::TrackSensor",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/sensor/TrackSensor.hpp",
+          "sha256": "fe6a7007e6391f46fdb34d687eea78c9249dc543b86e437a1bab034050f01dc1",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "GetMeasuredTracksECEF": {
+            "role": "api-signature",
+            "reason": "virtual const ::glue::models::common::TrackList& GetMeasuredTracksECEF() const"
+          },
+          "GetMeasuredTracksAER": {
+            "role": "api-signature",
+            "reason": "virtual const ::glue::models::common::TrackList& GetMeasuredTracksAER() const"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Api::environment::ModelsSceneInfoApi",
+        "native_type": "glue::models::api::environment::SceneInfo",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/environment/SceneInfo.hpp",
+          "sha256": "12264064a1c3c24d740e45865fff19db2753789d0e6a1b1c8a6d4c97161500d9",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "GetHost": {
+            "role": "api-signature",
+            "reason": "virtual PlatformPtr GetHost() const"
+          },
+          "GetRelGeometries": {
+            "role": "api-signature",
+            "reason": "virtual const RelGeoMap& GetRelGeometries() const"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Api::environment::ModelsRelGeoApi",
+        "native_type": "glue::models::api::environment::RelGeo",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/environment/RelGeo.hpp",
+          "sha256": "4e13ebcbd95c89f517bd19401b6c0992762ee3057997a83454063ed994716ef9",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "RelPosAER": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d RelPosAER()"
+          },
+          "RelPosNED": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d RelPosNED()"
+          },
+          "RelVelAER": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d RelVelAER()"
+          },
+          "SecondaryPosECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d SecondaryPosECEF() const"
+          },
+          "SecondaryVelECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d SecondaryVelECEF() const"
+          },
+          "SecondaryInstanceName": {
+            "role": "api-signature",
+            "reason": "virtual std::string SecondaryInstanceName() const"
+          },
+          "GetSecondaryObj": {
+            "role": "api-signature",
+            "reason": "virtual ::glue::models::api::PlatformPtr GetSecondaryObj() const"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Api::environment::ModelsIrPropagationApi",
+        "native_type": "glue::models::api::environment::IrPropagation",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/environment/IrPropagation.hpp",
+          "sha256": "fcea61c6c133982368270a1047a97f2f8e9be8d7a8757b402a945d8865173b31",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {}
+      },
+      {
+        "sysml_type": "gluemodels::Api::vulnerability::ModelsVulnerabilityApi",
+        "native_type": "glue::models::api::Vulnerability",
+        "role": "api",
+        "library": "Api",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/api/vulnerability/Vulnerability.hpp",
+          "sha256": "7867ffa7b72ad5cc6e1f6d811901394ede1933581a682297cbf555bccbc57c46",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {}
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::camera::effects::ModelsSimpleIrObjectEffectApi",
+        "native_type": "glue::models::sensor::SimpleIrObjectEffect",
+        "role": "api",
+        "library": "Sensor",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/camera/effects/SimpleIrEffect.hpp",
+          "sha256": "e0a56a49a9b54e41fd9f0b736fc132478ce5fbf2af04ae4357311b6a5c4dd171",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "ApplyObjectEffect": {
+            "role": "api-signature",
+            "reason": "virtual void ApplyObjectEffect( cv::Mat& objectImage , const LinAlg::Vector3d& relPosAER , const LinAlg::Vector2d& pixelCenter ) = 0"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::camera::effects::ModelsSimpleIrCameraEffectApi",
+        "native_type": "glue::models::sensor::SimpleIrCameraEffect",
+        "role": "api",
+        "library": "Sensor",
+        "semantic_bases": [],
+        "inputs": {},
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/camera/effects/SimpleIrEffect.hpp",
+          "sha256": "e0a56a49a9b54e41fd9f0b736fc132478ce5fbf2af04ae4357311b6a5c4dd171",
+          "public_bases": []
+        },
+        "constructible": false,
+        "non_native_features": {
+          "GetExposureSampleCount": {
+            "role": "api-signature",
+            "reason": "virtual std::uint32_t GetExposureSampleCount( const SimpleIrExposureContext& context ) const = 0"
+          },
+          "GetExposureSamplingPlan": {
+            "role": "api-signature",
+            "reason": "virtual SimpleIrExposureSamplingPlan GetExposureSamplingPlan( const SimpleIrExposureContext& context ) const"
+          },
+          "UsesTemporalAccumulation": {
+            "role": "api-signature",
+            "reason": "virtual bool UsesTemporalAccumulation() const"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Platform::Base",
+        "native_type": "glue::models::platform::Base",
+        "role": "model",
+        "library": "Platform",
+        "semantic_bases": [
+          "gluemodels::Api::platform::ModelsPlatformApi",
+          "GlueCore::OrderObject"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "refLLA": {
+            "path": "refLLA",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Utils::GeoVec<double>",
+              "value_kind": "custom",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            }
+          },
+          "bodyFrmCnv": {
+            "path": "bodyFrmCnv",
+            "contract": {
+              "required": false,
+              "type_name": "glue::BodyFrame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "RPY",
+                "XYZ"
+              ],
+              "current_value": "RPY"
+            }
+          },
+          "timeECIRef": {
+            "path": "timeECIRef",
+            "contract": {
+              "required": false,
+              "type_name": "string",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "2000-01-01 12:00:00.0"
+            }
+          },
+          "friendly": {
+            "path": "friendly",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "irReflectance": {
+            "path": "irReflectance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "internalIrradiance": {
+            "path": "internalIrradiance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "earthModel": {
+            "path": "earthModel",
+            "contract": {
+              "required": false,
+              "type_name": "glue::EarthModel::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "PZ90",
+                "ITRF",
+                "WGS84",
+                "CUSTOM"
+              ],
+              "current_value": "WGS84"
+            }
+          },
+          "geometry.file": {
+            "path": "geometry.file",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            },
+            "resource_role": "prescription"
+          },
+          "geometry.scale": {
+            "path": "geometry.scale",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "1.00000"
+            }
+          },
+          "geometry.rotation": {
+            "path": "geometry.rotation",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "geometry.offset": {
+            "path": "geometry.offset",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m"
+          }
+        },
+        "references": {
+          "vulnerability": {
+            "name": "vulnerability",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::api::Vulnerability",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/platform/Base.hpp",
+          "sha256": "87533563889bd3d577f5c85ab69b81806d8aa6f782e99582042e33a0729cce0a",
+          "public_bases": [
+            "glue::models::api::Platform",
+            "glue::OrderObject"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "GetPosECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetPosECEF() const override"
+          },
+          "GetVelECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetVelECEF() const override"
+          },
+          "GetOriECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetOriECEF() const override"
+          },
+          "GetRefLLA": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetRefLLA() const override"
+          },
+          "GetRefECEF": {
+            "role": "api-signature",
+            "reason": "virtual LinAlg::Vector3d GetRefECEF() const override"
+          },
+          "GetGeometryAsset": {
+            "role": "api-signature",
+            "reason": "const ::glue::models::api::common::GeometryAsset& GetGeometryAsset() const override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Platform::Stationary",
+        "native_type": "glue::models::platform::Stationary",
+        "role": "model",
+        "library": "Platform",
+        "semantic_bases": [
+          "gluemodels::Platform::Base"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "refLLA": {
+            "path": "refLLA",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Utils::GeoVec<double>",
+              "value_kind": "custom",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            }
+          },
+          "bodyFrmCnv": {
+            "path": "bodyFrmCnv",
+            "contract": {
+              "required": false,
+              "type_name": "glue::BodyFrame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "RPY",
+                "XYZ"
+              ],
+              "current_value": "RPY"
+            }
+          },
+          "timeECIRef": {
+            "path": "timeECIRef",
+            "contract": {
+              "required": false,
+              "type_name": "string",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "2000-01-01 12:00:00.0"
+            }
+          },
+          "friendly": {
+            "path": "friendly",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "irReflectance": {
+            "path": "irReflectance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "internalIrradiance": {
+            "path": "internalIrradiance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "earthModel": {
+            "path": "earthModel",
+            "contract": {
+              "required": false,
+              "type_name": "glue::EarthModel::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "PZ90",
+                "ITRF",
+                "WGS84",
+                "CUSTOM"
+              ],
+              "current_value": "WGS84"
+            }
+          },
+          "position": {
+            "path": "position",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m"
+          },
+          "orientation": {
+            "path": "orientation",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "frame": {
+            "path": "frame",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Frame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "CDU",
+                "RAE",
+                "BODY_XYZ",
+                "AER",
+                "BODY_RPY",
+                "UEN",
+                "ENU",
+                "LLA",
+                "NED",
+                "ECEF",
+                "ECI"
+              ],
+              "current_value": "NED"
+            }
+          },
+          "geometry.file": {
+            "path": "geometry.file",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            },
+            "resource_role": "prescription"
+          },
+          "geometry.scale": {
+            "path": "geometry.scale",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "1.00000"
+            }
+          },
+          "geometry.rotation": {
+            "path": "geometry.rotation",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "geometry.offset": {
+            "path": "geometry.offset",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m"
+          }
+        },
+        "references": {
+          "vulnerability": {
+            "name": "vulnerability",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::api::Vulnerability",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/platform/Stationary.hpp",
+          "sha256": "9080c9b22699af72e6b7b1fc05cb222c8a843702133a9ca1d8a00bac657d1423",
+          "public_bases": [
+            "glue::models::platform::Base"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RegisterIO": {
+            "role": "api-signature",
+            "reason": "void RegisterIO() override"
+          },
+          "Initialize": {
+            "role": "api-signature",
+            "reason": "void Initialize() override"
+          },
+          "Update": {
+            "role": "api-signature",
+            "reason": "void Update() override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Platform::ConstantMotion",
+        "native_type": "glue::models::platform::ConstantMotion",
+        "role": "model",
+        "library": "Platform",
+        "semantic_bases": [
+          "gluemodels::Platform::Base"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "refLLA": {
+            "path": "refLLA",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Utils::GeoVec<double>",
+              "value_kind": "custom",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            }
+          },
+          "bodyFrmCnv": {
+            "path": "bodyFrmCnv",
+            "contract": {
+              "required": false,
+              "type_name": "glue::BodyFrame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "RPY",
+                "XYZ"
+              ],
+              "current_value": "RPY"
+            }
+          },
+          "timeECIRef": {
+            "path": "timeECIRef",
+            "contract": {
+              "required": false,
+              "type_name": "string",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "2000-01-01 12:00:00.0"
+            }
+          },
+          "friendly": {
+            "path": "friendly",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "irReflectance": {
+            "path": "irReflectance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "internalIrradiance": {
+            "path": "internalIrradiance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "earthModel": {
+            "path": "earthModel",
+            "contract": {
+              "required": false,
+              "type_name": "glue::EarthModel::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "PZ90",
+                "ITRF",
+                "WGS84",
+                "CUSTOM"
+              ],
+              "current_value": "WGS84"
+            }
+          },
+          "position": {
+            "path": "position",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m"
+          },
+          "velocity": {
+            "path": "velocity",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Velocity",
+              "unit_base": "m/s",
+              "has_units": true,
+              "model_units": "m/s",
+              "io_units": "m/s",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m/s"
+          },
+          "acceleration": {
+            "path": "acceleration",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Acceleration",
+              "unit_base": "m/s/s",
+              "has_units": true,
+              "model_units": "m/s/s",
+              "io_units": "m/s/s",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m/s/s"
+          },
+          "frame": {
+            "path": "frame",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Frame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "CDU",
+                "RAE",
+                "BODY_XYZ",
+                "AER",
+                "BODY_RPY",
+                "UEN",
+                "ENU",
+                "LLA",
+                "NED",
+                "ECEF",
+                "ECI"
+              ],
+              "current_value": "NED"
+            }
+          },
+          "dieOnImpact": {
+            "path": "dieOnImpact",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "geometry.file": {
+            "path": "geometry.file",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            },
+            "resource_role": "prescription"
+          },
+          "geometry.scale": {
+            "path": "geometry.scale",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "1.00000"
+            }
+          },
+          "geometry.rotation": {
+            "path": "geometry.rotation",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "geometry.offset": {
+            "path": "geometry.offset",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m"
+          }
+        },
+        "references": {
+          "vulnerability": {
+            "name": "vulnerability",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::api::Vulnerability",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/platform/ConstantMotion.hpp",
+          "sha256": "185b374e2bf92d953832c8b934764820b68c3fec521fed2557d21bf800b9cf33",
+          "public_bases": [
+            "glue::models::platform::Base"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RegisterIO": {
+            "role": "api-signature",
+            "reason": "void RegisterIO() override"
+          },
+          "Initialize": {
+            "role": "api-signature",
+            "reason": "void Initialize() override"
+          },
+          "Update": {
+            "role": "api-signature",
+            "reason": "void Update() override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Platform::Relative",
+        "native_type": "glue::models::platform::Relative",
+        "role": "model",
+        "library": "Platform",
+        "semantic_bases": [
+          "gluemodels::Platform::Base"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "refLLA": {
+            "path": "refLLA",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Utils::GeoVec<double>",
+              "value_kind": "custom",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            }
+          },
+          "bodyFrmCnv": {
+            "path": "bodyFrmCnv",
+            "contract": {
+              "required": false,
+              "type_name": "glue::BodyFrame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "RPY",
+                "XYZ"
+              ],
+              "current_value": "RPY"
+            }
+          },
+          "timeECIRef": {
+            "path": "timeECIRef",
+            "contract": {
+              "required": false,
+              "type_name": "string",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "2000-01-01 12:00:00.0"
+            }
+          },
+          "friendly": {
+            "path": "friendly",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "irReflectance": {
+            "path": "irReflectance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "internalIrradiance": {
+            "path": "internalIrradiance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "earthModel": {
+            "path": "earthModel",
+            "contract": {
+              "required": false,
+              "type_name": "glue::EarthModel::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "PZ90",
+                "ITRF",
+                "WGS84",
+                "CUSTOM"
+              ],
+              "current_value": "WGS84"
+            }
+          },
+          "offset": {
+            "path": "offset",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            }
+          },
+          "frame": {
+            "path": "frame",
+            "contract": {
+              "required": false,
+              "type_name": "glue::Frame::e",
+              "value_kind": "choice",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [
+                "CDU",
+                "RAE",
+                "BODY_XYZ",
+                "AER",
+                "BODY_RPY",
+                "UEN",
+                "ENU",
+                "LLA",
+                "NED",
+                "ECEF",
+                "ECI"
+              ],
+              "current_value": "BODY_RPY"
+            }
+          },
+          "rotation": {
+            "path": "rotation",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "orientationLocked": {
+            "path": "orientationLocked",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "geometry.file": {
+            "path": "geometry.file",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            },
+            "resource_role": "prescription"
+          },
+          "geometry.scale": {
+            "path": "geometry.scale",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "1.00000"
+            }
+          },
+          "geometry.rotation": {
+            "path": "geometry.rotation",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "geometry.offset": {
+            "path": "geometry.offset",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 3ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "{0.00000,0.00000,0.00000}"
+            },
+            "units": "m"
+          }
+        },
+        "references": {
+          "relObj": {
+            "name": "relObj",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::platform::Base",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "vulnerability": {
+            "name": "vulnerability",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::api::Vulnerability",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/platform/Relative.hpp",
+          "sha256": "b6d5c14684bd8f97260d8fbbcc1e83b75225fd4aea43df33828ca0d5925c381f",
+          "public_bases": [
+            "glue::models::platform::Base"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RegisterIO": {
+            "role": "api-signature",
+            "reason": "void RegisterIO() override"
+          },
+          "RegisterReferences": {
+            "role": "api-signature",
+            "reason": "void RegisterReferences() override"
+          },
+          "Initialize": {
+            "role": "api-signature",
+            "reason": "void Initialize() override"
+          },
+          "Update": {
+            "role": "api-signature",
+            "reason": "void Update() override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Platform::RelGeo",
+        "native_type": "glue::models::platform::RelGeo",
+        "role": "model",
+        "library": "Platform",
+        "semantic_bases": [
+          "GlueCore::OrderObject",
+          "gluemodels::Api::environment::ModelsRelGeoApi"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          }
+        },
+        "references": {
+          "primary": {
+            "name": "primary",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::platform::Base",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "secondary": {
+            "name": "secondary",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::platform::Base",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/platform/RelGeo.hpp",
+          "sha256": "4d7893143cacf43d9beb59d3dc7ff3be5927687558fc59a2eda1cd8752051eff",
+          "public_bases": [
+            "glue::OrderObject",
+            "glue::models::api::environment::RelGeo"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RelPosAER": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector3d RelPosAER() override"
+          },
+          "RelPosNED": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector3d RelPosNED() override"
+          },
+          "RelVelAER": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector3d RelVelAER() override"
+          },
+          "SecondaryPosECEF": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector3d SecondaryPosECEF() const override"
+          },
+          "SecondaryVelECEF": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector3d SecondaryVelECEF() const override"
+          },
+          "SecondaryInstanceName": {
+            "role": "api-signature",
+            "reason": "std::string SecondaryInstanceName() const override"
+          },
+          "GetSecondaryObj": {
+            "role": "api-signature",
+            "reason": "::glue::models::api::PlatformPtr GetSecondaryObj() const override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Common::FOVBounds",
+        "native_type": "glue::models::common::FOVBounds",
+        "role": "model",
+        "library": "Platform",
+        "semantic_bases": [
+          "GlueCore::Object"
+        ],
+        "inputs": {
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "minAz": {
+            "path": "minAz",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "-0.785398"
+            },
+            "units": "rad"
+          },
+          "maxAz": {
+            "path": "maxAz",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.785398"
+            },
+            "units": "rad"
+          },
+          "minEl": {
+            "path": "minEl",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "-0.785398"
+            },
+            "units": "rad"
+          },
+          "maxEl": {
+            "path": "maxEl",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.785398"
+            },
+            "units": "rad"
+          },
+          "minRange": {
+            "path": "minRange",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "m"
+          },
+          "maxRange": {
+            "path": "maxRange",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "15000.0"
+            },
+            "units": "m"
+          }
+        },
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/common/FOVBounds.hpp",
+          "sha256": "d483556ccd8afd26bde622ce2959c5140bbe8d20ea25ed1de423fd48130547a5",
+          "public_bases": [
+            "glue::Object"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RegisterIO": {
+            "role": "api-signature",
+            "reason": "void RegisterIO() override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Environment::SceneInfo",
+        "native_type": "glue::models::environment::SceneInfo",
+        "role": "model",
+        "library": "Environment",
+        "semantic_bases": [
+          "GlueCore::OrderObject",
+          "gluemodels::Api::environment::ModelsSceneInfoApi"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "obscureFriendly": {
+            "path": "obscureFriendly",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          }
+        },
+        "references": {
+          "host": {
+            "name": "host",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::platform::Base",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/environment/SceneInfo.hpp",
+          "sha256": "88862d2f6df1919e4430e23070bc5833da3ced2808a03fc5999af9fa722f5fef",
+          "public_bases": [
+            "glue::OrderObject",
+            "glue::models::api::environment::SceneInfo"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "GetHost": {
+            "role": "api-signature",
+            "reason": "::glue::models::api::PlatformPtr GetHost() const override"
+          },
+          "GetRelGeometries": {
+            "role": "api-signature",
+            "reason": "const RelGeoMap_t& GetRelGeometries() const override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::camera::SimpleIr",
+        "native_type": "glue::models::sensor::SimpleIr",
+        "role": "model",
+        "library": "Sensor",
+        "semantic_bases": [
+          "gluemodels::Api::sensor::ModelsCameraApi",
+          "GlueCore::OrderObject"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "height": {
+            "path": "height",
+            "contract": {
+              "required": false,
+              "type_name": "unsigned int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "width": {
+            "path": "width",
+            "contract": {
+              "required": false,
+              "type_name": "unsigned int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "bitdepth": {
+            "path": "bitdepth",
+            "contract": {
+              "required": false,
+              "type_name": "unsigned int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "8"
+            }
+          },
+          "ifov": {
+            "path": "ifov",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "imageRotation": {
+            "path": "imageRotation",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "boresight": {
+            "path": "boresight",
+            "contract": {
+              "required": false,
+              "type_name": "LinAlg::Vector<double, 2ul>",
+              "value_kind": "custom",
+              "container_kind": "sequence",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "{0.00000,0.00000}"
+            },
+            "units": "rad"
+          },
+          "pixelPitch": {
+            "path": "pixelPitch",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "5.00000e-06"
+            },
+            "units": "m"
+          },
+          "detectorMinIrradiance": {
+            "path": "detectorMinIrradiance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "detectorMaxIrradiance": {
+            "path": "detectorMaxIrradiance",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "triangulationMinPixelRadius": {
+            "path": "triangulationMinPixelRadius",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "1.00000"
+            }
+          },
+          "triangulationSubsamplesPerAxis": {
+            "path": "triangulationSubsamplesPerAxis",
+            "contract": {
+              "required": false,
+              "type_name": "unsigned int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "4"
+            }
+          },
+          "integrationTime": {
+            "path": "integrationTime",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "sampleRate": {
+            "path": "sampleRate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "Hz"
+          },
+          "videoSavefile": {
+            "path": "videoSavefile",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "frameSavePath": {
+            "path": "frameSavePath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "frameSaveBitdepth": {
+            "path": "frameSaveBitdepth",
+            "contract": {
+              "required": false,
+              "type_name": "unsigned int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "framePngCompressionLevel": {
+            "path": "framePngCompressionLevel",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "3"
+            }
+          }
+        },
+        "references": {
+          "background": {
+            "name": "background",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::sensor::Background",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "irPropagation": {
+            "name": "irPropagation",
+            "many": false,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::api::environment::IrPropagation",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "platform": {
+            "name": "platform",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::api::Platform",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "sceneInfo": {
+            "name": "sceneInfo",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::api::environment::SceneInfo",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "frameEffects": {
+            "name": "frameEffects",
+            "many": true,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::sensor::SimpleIrFrameEffect",
+              "is_collection": true,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "objectEffects": {
+            "name": "objectEffects",
+            "many": true,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::sensor::SimpleIrObjectEffect",
+              "is_collection": true,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "superSampleEffects": {
+            "name": "superSampleEffects",
+            "many": true,
+            "contract": {
+              "required": false,
+              "target_type": "glue::models::sensor::SimpleIrCameraEffect",
+              "is_collection": true,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/camera/SimpleIr.hpp",
+          "sha256": "f24255874e3b1c73e7079aa21b55595e2f9ef8a1a759c7c0330ea3a03a907727",
+          "public_bases": [
+            "glue::models::api::sensor::Camera",
+            "glue::OrderObject"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "GetHeight": {
+            "role": "api-signature",
+            "reason": "std::uint32_t GetHeight() const override"
+          },
+          "GetWidth": {
+            "role": "api-signature",
+            "reason": "std::uint32_t GetWidth() const override"
+          },
+          "GetIfov": {
+            "role": "api-signature",
+            "reason": "double GetIfov() const override"
+          },
+          "SetIfov": {
+            "role": "api-signature",
+            "reason": "bool SetIfov( double ifov ) override"
+          },
+          "GetFocalLength": {
+            "role": "api-signature",
+            "reason": "double GetFocalLength() const override"
+          },
+          "GetPixelPitch": {
+            "role": "api-signature",
+            "reason": "double GetPixelPitch() const override"
+          },
+          "GetFov": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector2d GetFov() const override"
+          },
+          "GetImageRotation": {
+            "role": "api-signature",
+            "reason": "double GetImageRotation() const override"
+          },
+          "SetImageRotation": {
+            "role": "api-signature",
+            "reason": "bool SetImageRotation( double imageRotation ) override"
+          },
+          "GetBoresight": {
+            "role": "api-signature",
+            "reason": "LinAlg::Vector2d GetBoresight() const override"
+          },
+          "SetBoresight": {
+            "role": "api-signature",
+            "reason": "bool SetBoresight( const LinAlg::Vector2d& boresight ) override"
+          },
+          "GetFrame": {
+            "role": "api-signature",
+            "reason": "const std::vector<std::uint8_t>& GetFrame() const override"
+          },
+          "RegisterReferences": {
+            "role": "api-signature",
+            "reason": "void RegisterReferences() override"
+          },
+          "Initialize": {
+            "role": "api-signature",
+            "reason": "void Initialize() override"
+          },
+          "Update": {
+            "role": "api-signature",
+            "reason": "void Update() override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::GeometricSensor",
+        "native_type": "glue::models::sensor::GeometricSensor",
+        "role": "model",
+        "library": "Sensor",
+        "semantic_bases": [
+          "gluemodels::Api::sensor::ModelsTrackSensorApi",
+          "GlueCore::OrderObject"
+        ],
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "rate": {
+            "path": "rate",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Frequency",
+              "unit_base": "Hz",
+              "has_units": true,
+              "model_units": "Hz",
+              "io_units": "Hz",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "Hz"
+          },
+          "tstart": {
+            "path": "tstart",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "s"
+          },
+          "tstop": {
+            "path": "tstop",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Time",
+              "unit_base": "s",
+              "has_units": true,
+              "model_units": "s",
+              "io_units": "s",
+              "choices": [],
+              "current_value": "1.79769e+308"
+            },
+            "units": "s"
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "trkEstFrames": {
+            "path": "trkEstFrames",
+            "contract": {
+              "required": false,
+              "type_name": "unsigned int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "10"
+            }
+          },
+          "enableTrackLogging": {
+            "path": "enableTrackLogging",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "true"
+            }
+          },
+          "trackLoggingBinary": {
+            "path": "trackLoggingBinary",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "trackFilename": {
+            "path": "trackFilename",
+            "contract": {
+              "required": false,
+              "type_name": "string",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          }
+        },
+        "references": {
+          "fovBounds": {
+            "name": "fovBounds",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::common::FOVBounds",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "noise": {
+            "name": "noise",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::sensor::MLRRNoiseAER",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          },
+          "sceneInfo": {
+            "name": "sceneInfo",
+            "many": false,
+            "contract": {
+              "required": true,
+              "target_type": "glue::models::api::environment::SceneInfo",
+              "is_collection": false,
+              "is_constrained": false,
+              "constrained_size": -1
+            }
+          }
+        },
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/GeometricSensor.hpp",
+          "sha256": "e3f951834af2553adc9ee52d598d92390133257eaa6b5374f6e0dba88c048708",
+          "public_bases": [
+            "glue::models::api::sensor::TrackSensor",
+            "glue::OrderObject"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "GetTruthTracksECEF": {
+            "role": "api-signature",
+            "reason": "const ::glue::models::common::TrackList& GetTruthTracksECEF() const"
+          },
+          "GetTruthTracksAER": {
+            "role": "api-signature",
+            "reason": "const ::glue::models::common::TrackList& GetTruthTracksAER() const"
+          },
+          "GetMeasuredTracksECEF": {
+            "role": "api-signature",
+            "reason": "const ::glue::models::common::TrackList& GetMeasuredTracksECEF() const override"
+          },
+          "GetMeasuredTracksAER": {
+            "role": "api-signature",
+            "reason": "const ::glue::models::common::TrackList& GetMeasuredTracksAER() const override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::MLRRNoiseAER",
+        "native_type": "glue::models::sensor::MLRRNoiseAER",
+        "role": "model",
+        "library": "Sensor",
+        "semantic_bases": [
+          "GlueCore::Object"
+        ],
+        "inputs": {
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "azMeanAbsBias": {
+            "path": "azMeanAbsBias",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.0100000"
+            },
+            "units": "rad"
+          },
+          "azBiasStdDev": {
+            "path": "azBiasStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.0200000"
+            },
+            "units": "rad"
+          },
+          "azStdDev": {
+            "path": "azStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.0500000"
+            },
+            "units": "rad"
+          },
+          "azLambda": {
+            "path": "azLambda",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.700000"
+            }
+          },
+          "elMeanAbsBias": {
+            "path": "elMeanAbsBias",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.0100000"
+            },
+            "units": "rad"
+          },
+          "elBiasStdDev": {
+            "path": "elBiasStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.0200000"
+            },
+            "units": "rad"
+          },
+          "elLambda": {
+            "path": "elLambda",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.700000"
+            }
+          },
+          "elStdDev": {
+            "path": "elStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.0500000"
+            },
+            "units": "rad"
+          },
+          "rngMeanAbsBias": {
+            "path": "rngMeanAbsBias",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "m"
+          },
+          "rngBiasStdDev": {
+            "path": "rngBiasStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "30.0000"
+            },
+            "units": "m"
+          },
+          "rngStdDev": {
+            "path": "rngStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "3.00000"
+            },
+            "units": "m"
+          },
+          "rngLambda": {
+            "path": "rngLambda",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.700000"
+            }
+          },
+          "azRateMeanAbsBias": {
+            "path": "azRateMeanAbsBias",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "azRateBiasStdDev": {
+            "path": "azRateBiasStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "azRateStdDev": {
+            "path": "azRateStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00100000"
+            },
+            "units": "rad"
+          },
+          "azRateLambda": {
+            "path": "azRateLambda",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "elRateMeanAbsBias": {
+            "path": "elRateMeanAbsBias",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "elRateBiasStdDev": {
+            "path": "elRateBiasStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "elRateLambda": {
+            "path": "elRateLambda",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "elRateStdDev": {
+            "path": "elRateStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00100000"
+            },
+            "units": "rad"
+          },
+          "rngRateMeanAbsBias": {
+            "path": "rngRateMeanAbsBias",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "m"
+          },
+          "rngRateBiasStdDev": {
+            "path": "rngRateBiasStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "1.00000"
+            },
+            "units": "m"
+          },
+          "rngRateStdDev": {
+            "path": "rngRateStdDev",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Distance",
+              "unit_base": "m",
+              "has_units": true,
+              "model_units": "m",
+              "io_units": "m",
+              "choices": [],
+              "current_value": "0.500000"
+            },
+            "units": "m"
+          },
+          "rngRateLambda": {
+            "path": "rngRateLambda",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0.00000"
+            }
+          },
+          "seed": {
+            "path": "seed",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "90210"
+            }
+          }
+        },
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/MLRRNoiseAER.hpp",
+          "sha256": "5f278198b5c7a3eb40a0d9d2d50b02efc35b8df670b915b3ef57ac15b3dba24b",
+          "public_bases": [
+            "glue::Object"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RegisterIO": {
+            "role": "api-signature",
+            "reason": "void RegisterIO() override"
+          }
+        }
+      },
+      {
+        "sysml_type": "gluemodels::Sensor::camera::effects::Background",
+        "native_type": "glue::models::sensor::Background",
+        "role": "model",
+        "library": "Sensor",
+        "semantic_bases": [
+          "GlueCore::Object"
+        ],
+        "inputs": {
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            }
+          },
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "type_name": "int",
+              "value_kind": "integer",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "0"
+            }
+          },
+          "enable": {
+            "path": "enable",
+            "contract": {
+              "required": false,
+              "type_name": "bool",
+              "value_kind": "boolean",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "false"
+            }
+          },
+          "imageFile": {
+            "path": "imageFile",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            },
+            "resource_role": "input-file"
+          },
+          "metadataFile": {
+            "path": "metadataFile",
+            "contract": {
+              "required": false,
+              "type_name": "path",
+              "value_kind": "string",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": ""
+            },
+            "resource_role": "input-file"
+          },
+          "intensityScale": {
+            "path": "intensityScale",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "",
+              "unit_base": "",
+              "has_units": false,
+              "model_units": "",
+              "io_units": "",
+              "choices": [],
+              "current_value": "1.00000"
+            }
+          },
+          "azimuthOffset": {
+            "path": "azimuthOffset",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          },
+          "elevationOffset": {
+            "path": "elevationOffset",
+            "contract": {
+              "required": false,
+              "type_name": "double",
+              "value_kind": "number",
+              "container_kind": "scalar",
+              "unit_family": "Angle",
+              "unit_base": "rad",
+              "has_units": true,
+              "model_units": "rad",
+              "io_units": "rad",
+              "choices": [],
+              "current_value": "0.00000"
+            },
+            "units": "rad"
+          }
+        },
+        "references": {},
+        "source_contract": {
+          "header": "../models/src/glue/models/sensor/camera/effects/Background.hpp",
+          "sha256": "de4ac505d010b29e2d044930e8c81dffad25ed71c841a91293a4f71cb76a4cc5",
+          "public_bases": [
+            "glue::Object"
+          ]
+        },
+        "constructible": true,
+        "non_native_features": {
+          "RegisterIO": {
+            "role": "api-signature",
+            "reason": "void RegisterIO() override"
+          }
+        }
+      }
+    ]
+  },
+  "unresolved_types": []
+}

@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Glue · Campaigns</title>
+    <link rel="stylesheet" href="/assets/theme.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="rail" aria-label="Campaign navigation">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg
+              width="23"
+              height="23"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.3"
+            >
+              <circle cx="12" cy="12" r="8" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 1v6m0 10v6M1 12h6m10 0h6" />
+            </svg>
+          </div>
+          <div><strong>Glue</strong><span>Campaign console</span></div>
+        </div>
+        <div class="nav-label">Workspace</div>
+        <nav class="nav">
+          <button class="active" data-page="start" aria-current="page">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="4" y="4" width="16" height="16" rx="3" />
+              <path d="m10 8 6 4-6 4Z" /></svg
+            >Start campaign</button
+          ><button data-page="campaigns">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M4 19V9m8 10V4m8 15v-7" />
+              <path d="M2 21h20" /></svg
+            >Current campaign statuses<span class="count" id="campaign-count"
+              >0</span
+            ></button
+          ><button data-page="retrieve">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></svg
+            >Retrieve data<span class="count" id="retrieve-count">0</span>
+          </button>
+        </nav>
+        <div class="rail-bottom">
+          <div class="connection-card">
+            <div>
+              <div class="eyebrow">Cluster connection</div>
+              <div class="connection-state">
+                <span class="dot" id="connection-dot"></span
+                ><span id="connection-label">Checking connection</span>
+              </div>
+              <div class="connection-target" id="connection-target"></div>
+            </div>
+            <div class="connection-actions">
+              <button id="connect">Secure login</button
+              ><button
+                id="disconnect"
+                aria-label="Close SSH connection"
+                title="Close SSH connection"
+                hidden
+              >
+                Disconnect</button
+              ><button id="check-connection" aria-label="Check SSH connection">
+                ↻
+              </button>
+            </div>
+          </div>
+          <p class="rail-note">
+            Credentials stay in the local SSH terminal. Submitted simulations
+            continue when Cameo or this console closes.
+          </p>
+        </div>
+      </aside>
+      <main class="main" id="main">
+        <header class="topbar">
+          <div class="breadcrumb">
+            Glue studies /
+            <strong id="breadcrumb">Start campaign</strong>
+          </div>
+          <div class="actions">
+            <span class="local-badge">LOCAL WORKSPACE</span>
+          </div>
+        </header>
+        <div
+          class="notice error global-notice"
+          id="error"
+          role="alert"
+          hidden
+        ></div>
+        <div class="workspace-layout" id="workspace-layout">
+          <div class="workspace-center">
+            <section id="page-start" class="workspace-section">
+              <div class="workspace-heading">
+                <div>
+                  <div class="eyebrow">Campaign design</div>
+                  <h1>Simulation configurations</h1>
+                  <p class="description">
+                    Inspect a configuration. Include the layouts you want to
+                    compare.
+                  </p>
+                </div>
+                <span class="tag neutral" id="study-state">Loading study</span>
+              </div>
+              <div class="workspace-toolbar">
+                <label class="search-field"
+                  ><span class="sr-only">Find layouts</span
+                  ><input
+                    id="layout-search"
+                    placeholder="Find a layout…"
+                    type="search" /></label
+                ><span class="subtle" id="selection-summary"
+                  >0 layouts included</span
+                >
+              </div>
+              <div class="collection-container" id="layout-cards">
+                <p class="loading-line">Loading available layouts…</p>
+              </div>
+              <div id="qualification-note" class="notice" hidden></div>
+              <div class="workspace-primary-actions">
+                <div class="actions">
+                  <button id="preview-study" class="primary">
+                    Preview campaign</button
+                  ><button id="save-study">Save study</button
+                  ><button id="export-study" class="quiet">
+                    Export study file
+                  </button>
+                </div>
+              </div>
+              <div id="plan-summary" hidden></div>
+              <div class="workspace-actionbar">
+                <div id="preparation-summary" class="subtle">
+                  Preview the study before preparing inputs.
+                </div>
+                <div class="actions">
+                  <button id="prepare-study" class="primary">
+                    Prepare & stage inputs</button
+                  ><button id="register" disabled>Register campaign</button
+                  ><button id="submit" disabled>Submit to Slurm</button>
+                </div>
+              </div>
+            </section>
+            <section id="page-campaigns" class="workspace-section" hidden>
+              <div class="workspace-heading">
+                <div>
+                  <div class="eyebrow">Cluster activity</div>
+                  <h1>Campaigns</h1>
+                  <p class="description">
+                    Select a campaign to inspect progress. Open it to see its configurations.
+                  </p>
+                </div>
+              </div>
+              <nav id="campaign-breadcrumb" class="collection-breadcrumb" aria-label="Campaign navigation"></nav>
+              <div class="workspace-toolbar">
+                <div class="collection-filters">
+                  <label class="search-field"><span class="sr-only">Find campaigns</span><input id="campaign-search" placeholder="Find a campaign…" type="search" /></label>
+                  <label class="collection-filter"><span class="sr-only">Campaign status</span><select id="campaign-filter" aria-label="Campaign status"><option value="all">All statuses</option></select></label>
+                </div>
+                <span class="subtle" id="campaign-collection-summary"></span>
+              </div>
+              <div class="workspace-toolbar collection-refresh">
+                <label class="check-label"
+                  ><input id="auto-refresh" type="checkbox" checked />Update
+                  every 15 seconds</label
+                >
+                <div class="actions">
+                  <span class="subtle" id="last-refresh"></span
+                  ><button id="campaign-back" class="small quiet icon-button" aria-label="Back to all campaigns" title="Back to all campaigns" hidden>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m10 5-7 7 7 7M3 12h18" /></svg>
+                  </button><button id="refresh-campaigns" class="small">
+                    Refresh campaigns
+                  </button>
+                </div>
+              </div>
+              <div id="campaign-workspace"></div>
+              <p class="subtle collection-note">Waiting runs have not started. Paused configurations retain their remaining runs.</p>
+              <div id="campaign-actions" class="workspace-actionbar"></div>
+            </section>
+            <section id="page-retrieve" class="workspace-section" hidden>
+              <div class="workspace-heading">
+                <div>
+                  <div class="eyebrow">Verified results</div>
+                  <h1>Retrieve data</h1>
+                  <p class="description">
+                    Choose a completed campaign. Inspect transfers and archive
+                    verification.
+                  </p>
+                </div>
+                <span class="tag neutral" id="retrieval-eligible"
+                  >0 available</span
+                >
+              </div>
+              <div id="completed-campaigns"></div>
+              <div class="workspace-toolbar transfer-heading">
+                <h2>Transfers</h2>
+                <button id="refresh-transfers" class="small">
+                  Refresh transfers
+                </button>
+              </div>
+              <div id="transfer-list"></div>
+              <div class="workspace-actionbar">
+                <p class="subtle">
+                  Destination and transfer limits are in the inspector.
+                </p>
+                <button id="retrieve" class="primary" disabled>
+                  Retrieve & verify
+                </button>
+              </div>
+            </section>
+          </div>
+          <div
+            class="inspector-resize-handle"
+            id="inspector-resize"
+            role="separator"
+            aria-label="Resize inspector panel"
+            aria-orientation="vertical"
+            tabindex="0"
+          ></div>
+          <aside class="inspector" id="inspector">
+            <button id="toggle-inspector" class="inspector-toggle icon-button" aria-expanded="true" aria-controls="inspector-tabs inspector-content" aria-label="Collapse inspector" title="Collapse inspector">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 5l7 7-7 7V5Z" /></svg>
+            </button>
+            <header class="inspector-heading">
+              <div class="eyebrow">Inspector</div>
+              <h2 id="inspector-title">Layout configuration</h2>
+            </header>
+            <nav
+              class="inspector-tabs"
+              id="inspector-tabs"
+              role="tablist"
+              aria-label="Inspector sections"
+            ></nav>
+            <div class="inspector-content" id="inspector-content">
+              <div
+                data-inspector-workspace="start"
+                data-inspector-tab="layout"
+                id="layout-inspector"
+              ></div>
+              <div
+                data-inspector-workspace="start"
+                data-inspector-tab="conditions"
+                hidden
+              >
+                <div class="panel" id="design-panel">
+                  <div class="panel-header">
+                    <div>
+                      <div class="section-number">02 / Conditions</div>
+                      <h2>Sampling and parameters</h2>
+                      <p id="sampling-description">
+                        Define the settings and independent repetitions for this
+                        study.
+                      </p>
+                    </div>
+                    <button class="small quiet" id="reset-study">
+                      Reset changes
+                    </button>
+                  </div>
+                  <div class="notice info" id="conversion-note" hidden></div>
+                  <div class="form-grid spacer">
+                    <label class="field"
+                      ><span>Study name</span
+                      ><input
+                        id="study-name"
+                        placeholder="my-study"
+                        pattern="[A-Za-z0-9_.-]+" /></label
+                    ><label class="field"
+                      ><span>Sampling method</span
+                      ><select id="sampling-method">
+                        <option value="lhs">Latin hypercube</option>
+                        <option value="random">Random sampling</option>
+                        <option value="grid">Parameter grid</option>
+                        <option value="explicit">Defined conditions</option>
+                      </select></label
+                    ><label class="field" id="samples-field"
+                      ><span>Sampled settings</span
+                      ><input
+                        id="sample-count"
+                        type="number"
+                        min="1"
+                        step="1" /></label
+                    ><label class="field"
+                      ><span>Independent repetitions</span
+                      ><input
+                        id="replicates"
+                        type="number"
+                        min="1"
+                        step="1" /></label
+                    ><label class="field"
+                      ><span>Random seed</span
+                      ><input
+                        id="seed"
+                        inputmode="numeric"
+                        pattern="[0-9]+"
+                        autocomplete="off"
+                      /><small
+                        >Retained exactly for repeatable runs.</small
+                      ></label
+                    >
+                  </div>
+                  <div class="parameter-section" id="parameters"></div>
+                  <div id="conditions"></div>
+                  <div class="divider"></div>
+                </div>
+              </div>
+              <div
+                data-inspector-workspace="start"
+                data-inspector-tab="run"
+                hidden
+              >
+                <div id="runtime-inspector"></div>
+                <details class="subsection">
+                  <summary>Study file and model</summary>
+                  <div class="subsection-body">
+                    <div class="file-row">
+                      <label class="field"
+                        ><span>Portable study file</span
+                        ><input
+                          id="study-path"
+                          placeholder="/absolute/path/to/study.json"
+                          autocomplete="off" /></label
+                      ><button id="load-study">Load study</button>
+                    </div>
+                    <p class="subtle" id="model-label"></p>
+                  </div>
+                </details>
+                <div class="panel">
+                  <div class="panel-header">
+                    <div>
+                      <div class="section-number">03 / Run preparation</div>
+                      <h2>Prepare, register, then submit</h2>
+                      <p>
+                        Each step is explicit. Preparing a package does not
+                        start simulations.
+                      </p>
+                    </div>
+                  </div>
+                  <details class="subsection">
+                    <summary>Use an existing prepared campaign</summary>
+                    <div class="subsection-body">
+                      <label class="file-field"
+                        >Prepared campaign file<input
+                          id="campaign-file"
+                          type="file"
+                          accept=".json" /></label
+                      ><button id="review-campaign" class="small">
+                        Review prepared campaign
+                      </button>
+                    </div>
+                  </details>
+                  <details class="subsection">
+                    <summary>Use a Cameo study export</summary>
+                    <div class="subsection-body">
+                      <p class="subtle" id="cameo-study">
+                        Checking for a study selected in Cameo…
+                      </p>
+                      <div class="actions spacer">
+                        <button id="preview-current" class="small">
+                          Preview selected study</button
+                        ><button id="prepare-current" class="small">
+                          Prepare selected study
+                        </button>
+                      </div>
+                      <details class="subsection">
+                        <summary>
+                          Import a definition and model snapshot
+                        </summary>
+                        <label class="file-field"
+                          >Exported study definition<input
+                            id="definition-file"
+                            type="file"
+                            accept=".json" /></label
+                        ><label class="file-field"
+                          >Exact SysML text snapshot<input
+                            id="model-file"
+                            type="file"
+                            accept=".sysml,.kerml" /></label
+                        ><button id="sample-files" class="small">
+                          Preview imported study
+                        </button>
+                      </details>
+                    </div>
+                  </details>
+                </div>
+              </div>
+              <div
+                data-inspector-workspace="campaigns"
+                data-inspector-tab="campaign"
+                id="campaign-detail"
+                hidden
+              ></div>
+              <div
+                data-inspector-workspace="campaigns"
+                data-inspector-tab="cases"
+                id="case-inspector"
+                hidden
+              ></div>
+              <div
+                data-inspector-workspace="retrieve"
+                data-inspector-tab="destination"
+                hidden
+              >
+                <div id="retrieval-context"></div>
+                <div class="form-grid">
+                  <label class="field"
+                    ><span>Completed campaign</span
+                    ><select id="retrieve-campaign">
+                      <option value="">No completed campaigns</option>
+                    </select></label
+                  ><label class="field"
+                    ><span>Transfer limit</span
+                    ><select id="transfer-limit">
+                      <option value="1073741824">1 GiB</option>
+                      <option value="5368709120">5 GiB</option>
+                      <option value="10737418240" selected>10 GiB</option>
+                    </select></label
+                  >
+                </div>
+                <label class="field spacer"><span>Data package</span><select id="retrieve-package"><option value="">Choose a campaign first</option></select></label>
+                <div class="form-grid spacer">
+                  <label class="field"><span>First run</span><input id="retrieve-case-start" type="number" min="1" step="1" /></label>
+                  <label class="field"><span>Run count</span><input id="retrieve-case-count" type="number" min="1" step="1" /></label>
+                </div>
+                <p id="retrieval-range-summary" class="subtle spacer"></p>
+                <div class="file-row spacer">
+                  <label class="field"
+                    ><span>Local destination folder</span
+                    ><input
+                      id="retrieve-destination"
+                      placeholder="C:\Users\you\Downloads\GlueStudy"
+                      autocomplete="off"
+                    /><small
+                      >Choose a local Windows or Linux folder accessible to this
+                      console.</small
+                    ></label
+                  >
+                </div>
+                <p class="subtle spacer" id="retrieval-explanation">
+                  Connect to the cluster to find completed campaigns.
+                </p>
+              </div>
+              <div
+                data-inspector-workspace="retrieve"
+                data-inspector-tab="archive"
+                id="archive-inspector"
+                hidden
+              ></div>
+              <details class="diagnostics">
+                <summary>Technical details</summary>
+                <pre id="diagnostics">No operation selected.</pre>
+              </details>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+    <dialog id="ssh-login" class="login-dialog" aria-labelledby="ssh-login-title">
+      <form id="ssh-login-form">
+        <div class="eyebrow">Cluster connection</div>
+        <h2 id="ssh-login-title">Sign in to <span id="ssh-login-host"></span></h2>
+        <label class="field"><span>SSH username</span>
+          <input id="ssh-username" name="username" autocomplete="username" required maxlength="160" />
+        </label>
+        <p class="subtle">Continue to enter your password in the local OpenSSH window.
+          Passwords are not entered or saved in this console.</p>
+        <p class="subtle">This deployment profile is configured for <strong id="ssh-profile-user"></strong>.
+          Its remote storage and deployment paths remain unchanged when choosing another username.</p>
+        <div class="login-dialog-actions">
+          <button id="ssh-login-cancel" type="button">Cancel</button>
+          <button id="ssh-login-continue" type="submit" class="primary">Continue to password</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/assets/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,104 @@
+{
+  "schema": "glue-cameo-semantic-instance-fixture-v1",
+  "selected": {
+    "id": "fixture/models-platform",
+    "element_id": "fixture/models-platform",
+    "name": "ModelsPlatformStudy",
+    "types": [
+      "GlueCore::Executor",
+      "GlueCore::Object"
+    ],
+    "values": {
+      "seed": 314159
+    },
+    "references": {},
+    "children": [
+      {
+        "id": "fixture/models-platform/system",
+        "element_id": "fixture/models-platform/system",
+        "name": "system",
+        "types": [
+          "GlueCore::System",
+          "GlueCore::TemporalObject",
+          "GlueCore::Object",
+          "GlueCore::ObjectContainer"
+        ],
+        "values": {
+          "rate": 10,
+          "tstart": 0,
+          "tstop": 0.2
+        },
+        "references": {},
+        "children": [
+          {
+            "id": "fixture/models-platform/system/stationary",
+            "element_id": "fixture/models-platform/system/stationary",
+            "name": "stationary",
+            "types": [
+              "gluemodels::Platform::Stationary",
+              "gluemodels::Platform::Base",
+              "gluemodels::Api::platform::ModelsPlatformApi",
+              "GlueCore::OrderObject",
+              "GlueCore::TemporalObject",
+              "GlueCore::Object"
+            ],
+            "values": {
+              "initOrder": 1,
+              "order": 1,
+              "rate": 10,
+              "tstart": 0,
+              "tstop": 0.2,
+              "enableProfiling": false,
+              "position": "{1,2,3}",
+              "orientation": "{0,0,0}",
+              "frame": "ENU",
+              "refLLA": "{0,0,0}"
+            },
+            "references": {},
+            "children": []
+          },
+          {
+            "id": "fixture/models-platform/system/platformState",
+            "element_id": "fixture/models-platform/system/platformState",
+            "name": "platformState",
+            "types": [
+              "glueoptics::glue_optics_models::PlatformStateProvider",
+              "GlueCore::Object",
+              "glueoptics::glue_optics::api::SpatialStateProviderApi"
+            ],
+            "values": {
+              "initOrder": 2
+            },
+            "references": {
+              "platform": [
+                "fixture/models-platform/system/stationary"
+              ]
+            },
+            "children": []
+          },
+          {
+            "id": "fixture/models-platform/system/sensorFrame",
+            "element_id": "fixture/models-platform/system/sensorFrame",
+            "name": "sensorFrame",
+            "types": [
+              "glueoptics::glue_optics::objects::AttachedFrame",
+              "GlueCore::Object",
+              "glueoptics::glue_optics::api::SpatialStateProviderApi"
+            ],
+            "values": {
+              "initOrder": 3,
+              "position": "{0.1,0.2,0.3}",
+              "rotation": "{0,0,0}"
+            },
+            "references": {
+              "parentState": [
+                "fixture/models-platform/system/platformState"
+              ]
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

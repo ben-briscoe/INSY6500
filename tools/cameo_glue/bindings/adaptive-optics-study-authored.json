@@ -1,0 +1,455 @@
+{
+  "schema": "glue-cameo-authored-types-v1",
+  "source_model": {
+    "uri": "../library/AdaptiveOpticsStudy.sysml",
+    "sha256": "62ae583e53d1b277a1cc0d3c0e47a77d7202917b83e978f0158772148e866276"
+  },
+  "binding": {
+    "schema": "glue-cameo-library-v1",
+    "library_id": "org.radiance.adaptive-optics.study",
+    "version": "2026.11.1",
+    "core_contract_version": "2026.11.1",
+    "sysml_root": "AdaptiveOpticsStudy",
+    "description": "Source-aligned public contracts; native types, library aliases and input/reference paths are unchanged. Native in-place reorganization and final native text capture are separate gates.",
+    "dependencies": [
+      {
+        "library_id": "org.radiance.glue.core",
+        "version": "2026.11.1"
+      },
+      {
+        "library_id": "org.radiance.glue.optics",
+        "version": "2026.11.1"
+      }
+    ],
+    "definitions": [
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'API Contracts'::ScalarFieldLink",
+        "native_type": null,
+        "role": "display-interface",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "constructible": false,
+        "semantic_bases": [
+          "Interfaces::BinaryInterface"
+        ],
+        "non_native_features": {
+          "sending": {
+            "role": "display-port",
+            "reason": "Diagram endpoint showing the sender of an optical field; native references carry the executable wiring."
+          },
+          "receiving": {
+            "role": "display-port",
+            "reason": "Diagram endpoint showing the receiver of an optical field; this interface does not construct a native model."
+          }
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'API Contracts'::BeamBundleLink",
+        "native_type": null,
+        "role": "display-interface",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "constructible": false,
+        "semantic_bases": [
+          "Interfaces::BinaryInterface"
+        ],
+        "non_native_features": {
+          "sending": {
+            "role": "display-port",
+            "reason": "Diagram endpoint showing the sender of independent optical fields; native references carry the executable wiring."
+          },
+          "receiving": {
+            "role": "display-port",
+            "reason": "Diagram endpoint showing the receiver of independent optical fields; this interface does not construct a native model."
+          }
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'API Contracts'::CommandBundleLink",
+        "native_type": null,
+        "role": "display-interface",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "constructible": false,
+        "semantic_bases": [
+          "Interfaces::BinaryInterface"
+        ],
+        "non_native_features": {
+          "sending": {
+            "role": "display-port",
+            "reason": "Diagram endpoint showing the sender of mirror commands; native references carry the executable wiring."
+          },
+          "receiving": {
+            "role": "display-port",
+            "reason": "Diagram endpoint showing the receiver of mirror commands; this interface does not construct a native model."
+          }
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::ArtifactResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::GlueXmlTemplate",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::ArtifactResource"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::LayoutManifest",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::ArtifactResource"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::ArtifactResource"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::WfsCalibrationResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource"
+        ],
+        "external_inputs": {
+          "format": "json",
+          "uri_feature": "uri",
+          "sha256_feature": "sha256",
+          "target_reference": "targetModel",
+          "inputs_feature": "nativeInputNames",
+          "values_pointer": "/values",
+          "nonempty_inputs": [
+            "referenceX_m",
+            "referenceY_m"
+          ]
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::DetectorCalibrationResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource"
+        ],
+        "external_inputs": {
+          "format": "json",
+          "uri_feature": "uri",
+          "sha256_feature": "sha256",
+          "target_reference": "targetModel",
+          "inputs_feature": "nativeInputNames",
+          "values_pointer": "/values"
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::ReconstructorCalibrationResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource"
+        ],
+        "external_inputs": {
+          "format": "json",
+          "uri_feature": "uri",
+          "sha256_feature": "sha256",
+          "target_reference": "targetModel",
+          "inputs_feature": "nativeInputNames",
+          "values_pointer": "/values",
+          "nonempty_inputs": [
+            "response",
+            "projection"
+          ]
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::ControlCalibrationResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource"
+        ],
+        "external_inputs": {
+          "format": "json",
+          "uri_feature": "uri",
+          "sha256_feature": "sha256",
+          "target_reference": "targetModel",
+          "inputs_feature": "nativeInputNames",
+          "values_pointer": "/values",
+          "nonempty_inputs": [
+            "response"
+          ]
+        }
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::NominalFieldResource",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::CalibrationResource"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Simulation Assets'::StudyDefinitionFile",
+        "native_type": null,
+        "role": "resource",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Simulation Assets'::ArtifactResource"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::TurbulenceRegion",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {
+          "regionIdentifier": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "length_m": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "layerCount": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "layerPositions_m": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "fftSolver": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          }
+        },
+        "children": "*",
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::OpticalBench",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {
+          "correctionMode": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "idealChannelIsolation": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "geometryStatus": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "scenarioContract": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "layoutManifest": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "xmlTemplate": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          },
+          "studyDefinition": {
+            "role": "assembly-setting",
+            "reason": "Authored assembly parameter/reference or qualification metadata; not a fabricated native physics input."
+          }
+        },
+        "children": "*",
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::CorrectionOptics",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::TurbulenceEnvironment",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::BeaconOptics",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::WavefrontSensingAndControl",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::EvaluationAssembly",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::OpticalTrainAssembly",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::WfsStationAssembly",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::SimulationSupport",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      },
+      {
+        "sysml_type": "AdaptiveOpticsStudy::'Layout Assemblies'::SimulationAssetCollection",
+        "native_type": null,
+        "role": "transparent-assembly",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "non_native_features": {},
+        "children": "*",
+        "semantic_bases": [
+          "AdaptiveOpticsStudy::'Layout Assemblies'::ConfigurationAssembly"
+        ]
+      }
+    ]
+  },
+  "unresolved_types": []
+}

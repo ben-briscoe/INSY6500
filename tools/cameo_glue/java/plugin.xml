@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="org.radiance.glue.foundation" name="Glue Configuration Export" version="0.1.0"
+        provider-name="Radiance research tools" class="org.radiance.glue.cameo.sdk.GlueFoundationPlugin">
+    <requires>
+        <api version="1.0"/>
+        <required-plugin id="com.dassault_systemes.modeler.magic.sysml" name="SysML v2"/>
+    </requires>
+    <runtime><library name="glue-foundation.jar"/></runtime>
+</plugin>

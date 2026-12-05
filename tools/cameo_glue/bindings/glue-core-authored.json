@@ -1,0 +1,345 @@
+{
+  "schema": "glue-cameo-authored-types-v1",
+  "source_model": {
+    "uri": "../library/GlueCore.sysml",
+    "sha256": "0c5f6d52625b5e95faaf02d880fbc0d9e061b02845f38734ed192ec537cd96ab"
+  },
+  "binding": {
+    "schema": "glue-cameo-library-v1",
+    "library_id": "org.radiance.glue.core",
+    "version": "2026.11.1",
+    "core_contract_version": "2026.11.1",
+    "sysml_root": "GlueCore",
+    "description": "Core configuration catalog. Numeric units are explicit; native configuration services own validation and clock preparation.",
+    "definitions": [
+      {
+        "sysml_type": "GlueCore::Object",
+        "native_type": "glue::Object",
+        "role": "model",
+        "library": "",
+        "inputs": {
+          "initOrder": {
+            "path": "initOrder",
+            "contract": {
+              "required": false,
+              "value_kind": "integer"
+            }
+          },
+          "outputPath": {
+            "path": "outputPath",
+            "contract": {
+              "required": false,
+              "value_kind": "string"
+            }
+          }
+        },
+        "references": {},
+        "execution_role": "object",
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "GlueCore::IClock",
+        "native_type": "glue::IClock",
+        "role": "api",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "constructible": false,
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "GlueCore::ObjectContainer",
+        "native_type": "glue::ObjectContainer",
+        "role": "container-mixin",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "constructible": false,
+        "children": "objects",
+        "semantic_bases": []
+      },
+      {
+        "sysml_type": "GlueCore::TemporalObject",
+        "native_type": "glue::TemporalObject",
+        "role": "model",
+        "library": "",
+        "inputs": {
+          "rate": {
+            "path": "rate",
+            "units": "Hz",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Frequency"
+            }
+          },
+          "tstart": {
+            "path": "tstart",
+            "units": "s",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Time"
+            }
+          },
+          "tstop": {
+            "path": "tstop",
+            "units": "s",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Time"
+            }
+          },
+          "enableProfiling": {
+            "path": "enableProfiling",
+            "contract": {
+              "required": false,
+              "value_kind": "boolean"
+            }
+          }
+        },
+        "references": {},
+        "semantic_bases": [
+          "GlueCore::Object"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::OrderObject",
+        "native_type": "glue::OrderObject",
+        "role": "model",
+        "library": "",
+        "inputs": {
+          "order": {
+            "path": "order",
+            "contract": {
+              "required": false,
+              "value_kind": "integer"
+            }
+          }
+        },
+        "references": {},
+        "semantic_bases": [
+          "GlueCore::TemporalObject"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::ModelLogger",
+        "native_type": "glue::ModelLogger",
+        "role": "model",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "semantic_bases": [
+          "GlueCore::OrderObject"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::Clock",
+        "native_type": "glue::Clock",
+        "role": "model",
+        "library": "",
+        "inputs": {
+          "utcRefTime": {
+            "path": "utcRefTime",
+            "contract": {
+              "required": false,
+              "value_kind": "string"
+            }
+          }
+        },
+        "references": {},
+        "semantic_bases": [
+          "GlueCore::IClock",
+          "GlueCore::Object"
+        ],
+        "absent_inputs": [
+          "rate",
+          "tstart",
+          "tstop"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::RTClock",
+        "native_type": "glue::RTClock",
+        "role": "model",
+        "library": "",
+        "inputs": {
+          "realtime": {
+            "path": "realtime",
+            "contract": {
+              "required": false,
+              "value_kind": "boolean"
+            }
+          },
+          "realtimerates": {
+            "path": "realtimerates",
+            "units": "Hz",
+            "contract": {
+              "required": false,
+              "value_kind": "custom",
+              "unit_family": "Frequency",
+              "container_kind": "sequence"
+            }
+          },
+          "wallClockStartUTC": {
+            "path": "wallClockStartUTC",
+            "contract": {
+              "required": false,
+              "value_kind": "string"
+            }
+          },
+          "processingdelay": {
+            "path": "processingdelay",
+            "units": "ns",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Time"
+            }
+          }
+        },
+        "references": {},
+        "semantic_bases": [
+          "GlueCore::Clock"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::System",
+        "native_type": "glue::System",
+        "role": "model",
+        "library": "",
+        "inputs": {},
+        "references": {
+          "clock": {
+            "name": "clock",
+            "many": false,
+            "satisfaction": "core-system-clock",
+            "contract": {
+              "required": true,
+              "target_type": "glue::IClock"
+            }
+          }
+        },
+        "execution_role": "system",
+        "children": "objects",
+        "semantic_bases": [
+          "GlueCore::TemporalObject",
+          "GlueCore::ObjectContainer"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::Subsystem",
+        "native_type": "glue::Subsystem",
+        "role": "model",
+        "library": "",
+        "inputs": {},
+        "references": {},
+        "execution_role": "subsystem",
+        "children": "objects",
+        "semantic_bases": [
+          "GlueCore::OrderObject",
+          "GlueCore::ObjectContainer"
+        ]
+      },
+      {
+        "sysml_type": "GlueCore::Executor",
+        "native_type": "glue::Executor",
+        "role": "model",
+        "library": "",
+        "inputs": {
+          "seed": {
+            "path": "seed",
+            "contract": {
+              "required": false,
+              "value_kind": "integer"
+            }
+          },
+          "threaded": {
+            "path": "threaded",
+            "contract": {
+              "required": false,
+              "value_kind": "boolean"
+            }
+          },
+          "enableOutput": {
+            "path": "enableOutput",
+            "contract": {
+              "required": false,
+              "value_kind": "boolean"
+            }
+          },
+          "clevel": {
+            "path": "clevel",
+            "contract": {
+              "required": false,
+              "value_kind": "choice"
+            }
+          },
+          "flevel": {
+            "path": "flevel",
+            "contract": {
+              "required": false,
+              "value_kind": "choice"
+            }
+          },
+          "tstart": {
+            "path": "tstart",
+            "units": "s",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Time"
+            }
+          },
+          "tstop": {
+            "path": "tstop",
+            "units": "s",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Time"
+            }
+          },
+          "threadSynchronized": {
+            "path": "threadSynchronized",
+            "contract": {
+              "required": false,
+              "value_kind": "boolean"
+            }
+          },
+          "threadSyncRate": {
+            "path": "threadSyncRate",
+            "units": "Hz",
+            "contract": {
+              "required": false,
+              "value_kind": "number",
+              "unit_family": "Frequency"
+            }
+          },
+          "realtimeLogging": {
+            "path": "realtimeLogging",
+            "contract": {
+              "required": false,
+              "value_kind": "boolean"
+            }
+          },
+          "logfilename": {
+            "path": "logfilename",
+            "contract": {
+              "required": false,
+              "value_kind": "string"
+            }
+          }
+        },
+        "references": {},
+        "execution_role": "executor",
+        "children": "systems",
+        "semantic_bases": [
+          "GlueCore::Object"
+        ]
+      }
+    ]
+  },
+  "unresolved_types": []
+}

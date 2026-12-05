@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710" role="img" aria-labelledby="hpc-title hpc-desc">
+  <title id="hpc-title">HPC campaign execution across five compute nodes</title>
+  <desc id="hpc-desc">The Cameo plugin submits configurations to a head node, where Slurm schedules independent simulations. The primary compute node runs two A30 GPU simulations and twenty-four CPU simulations. Workstation 1 runs three CPU simulations; Workstations 2 and 3 each run one M6000 GPU simulation and two CPU simulations; Workstation 4 runs three CPU simulations. Together this recorded allocation supports thirty-eight simultaneous simulations: four GPU and thirty-four CPU. Workers transfer outputs to shared result storage. Submitted jobs continue without Cameo or the laptop remaining open.</desc>
+  <defs>
+    <marker id="submit-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1 9 5 0 9Z" fill="#18bdf7"/></marker>
+    <marker id="result-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1 9 5 0 9Z" fill="#5dd8c0"/></marker>
+    <linearGradient id="node-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d2746"/><stop offset="1" stop-color="#0a2039"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="708" rx="12" fill="#071a33" stroke="#254765"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="30" y="40" fill="#eaf7ff" font-size="26" font-weight="600">Simulation campaigns on shared compute resources</text>
+    <text x="30" y="69" fill="#9fb6ca" font-size="16">Recorded study allocation · November 26, 2026</text>
+
+    <rect x="30" y="107" width="240" height="100" rx="8" fill="url(#node-panel)" stroke="#426783"/>
+    <text x="50" y="141" fill="#eaf7ff" font-size="22" font-weight="600">Cameo + plugin</text>
+    <text x="50" y="173" fill="#9fb6ca" font-size="17">Submit · monitor · retrieve</text>
+    <path d="M278 157H328" fill="none" stroke="#18bdf7" stroke-width="2.5" marker-end="url(#submit-arrow)"/>
+
+    <rect x="338" y="107" width="230" height="100" rx="8" fill="url(#node-panel)" stroke="#18bdf7"/>
+    <text x="358" y="141" fill="#eaf7ff" font-size="22" font-weight="600">Head node</text>
+    <text x="358" y="173" fill="#9fb6ca" font-size="19">Slurm scheduling</text>
+
+    <rect x="790" y="107" width="380" height="100" rx="8" fill="#0d2e3d" stroke="#376378"/>
+    <text x="812" y="141" fill="#eaf7ff" font-size="24" font-weight="600">38 simultaneous simulations</text>
+    <text x="812" y="175" fill="#5dd8c0" font-size="20">4 GPU + 34 CPU</text>
+
+    <!-- The scheduler dispatches one simulation per available study slot. -->
+    <path d="M453 207V254M170 254H1072.5" fill="none" stroke="#18bdf7" stroke-width="2"/>
+    <g fill="none" stroke="#18bdf7" stroke-width="2" marker-end="url(#submit-arrow)">
+      <path d="M170 254V292"/><path d="M427.5 254V292"/><path d="M642.5 254V292"/><path d="M857.5 254V292"/><path d="M1072.5 254V292"/>
+    </g>
+    <text x="30" y="276" fill="#9fb6ca" font-size="16">Scheduled runs</text>
+
+    <g fill="url(#node-panel)" stroke="#426783" stroke-width="1.3">
+      <rect x="30" y="298" width="280" height="182" rx="8"/>
+      <rect x="330" y="298" width="195" height="182" rx="8"/>
+      <rect x="545" y="298" width="195" height="182" rx="8"/>
+      <rect x="760" y="298" width="195" height="182" rx="8"/>
+      <rect x="975" y="298" width="195" height="182" rx="8"/>
+    </g>
+    <g fill="#eaf7ff" font-size="21" font-weight="600">
+      <text x="48" y="333">Primary compute node</text>
+      <text x="347" y="333">Workstation 1</text>
+      <text x="562" y="333">Workstation 2</text>
+      <text x="777" y="333">Workstation 3</text>
+      <text x="992" y="333">Workstation 4</text>
+    </g>
+    <g fill="#18bdf7" font-size="19">
+      <text x="48" y="371">2 GPU sims · A30</text>
+      <text x="562" y="369">1 GPU sim</text>
+      <text x="777" y="369">1 GPU sim</text>
+    </g>
+    <g fill="#9fb6ca" font-size="16">
+      <text x="562" y="392">M6000</text>
+      <text x="777" y="392">M6000</text>
+      <text x="347" y="397">CPU only</text>
+      <text x="992" y="397">CPU only</text>
+    </g>
+    <g fill="#eaf7ff" font-size="19">
+      <text x="48" y="408">24 CPU sims</text>
+      <text x="347" y="371">3 CPU sims</text>
+      <text x="562" y="422">2 CPU sims</text>
+      <text x="777" y="422">2 CPU sims</text>
+      <text x="992" y="371">3 CPU sims</text>
+    </g>
+    <g fill="#5dd8c0" font-size="17" font-weight="600">
+      <text x="48" y="455">26 concurrent sims</text>
+      <text x="347" y="455">3 concurrent sims</text>
+      <text x="562" y="455">3 concurrent sims</text>
+      <text x="777" y="455">3 concurrent sims</text>
+      <text x="992" y="455">3 concurrent sims</text>
+    </g>
+
+    <!-- Completed outputs leave local worker scratch for durable shared storage. -->
+    <g fill="none" stroke="#5dd8c0" stroke-width="2">
+      <path d="M170 480V515M427.5 480V515M642.5 480V515M857.5 480V515M1072.5 480V515M170 515H1072.5"/>
+      <path d="M642.5 515V552" marker-end="url(#result-arrow)"/>
+    </g>
+    <text x="825" y="544" fill="#9fb6ca" font-size="16">Completed outputs leave worker scratch</text>
+    <rect x="432" y="558" width="420" height="87" rx="8" fill="#10352f" stroke="#5dd8c0"/>
+    <text x="454" y="591" fill="#eaf7ff" font-size="22" font-weight="600">Shared result storage</text>
+    <text x="454" y="621" fill="#b4d4d0" font-size="17">Dataset · configurations · completion records</text>
+    <text x="30" y="685" fill="#9fb6ca" font-size="18">Submitted jobs continue when Cameo or the laptop is closed.</text>
+  </g>
+</svg>

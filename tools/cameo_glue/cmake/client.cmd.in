@@ -1,0 +1,7 @@
+@echo off
+setlocal
+set "CLIENT_DATA=%~dp0@_clientDataFromBinWindows@"
+set "PYTHONPATH=%CLIENT_DATA%\cameo_glue\python;%CLIENT_DATA%\cameo_glue_bridge;%PYTHONPATH%"
+set "PYTHONDONTWRITEBYTECODE=1"
+"@Python3_EXECUTABLE@" @_moduleArguments@ %*
+exit /b %ERRORLEVEL%
